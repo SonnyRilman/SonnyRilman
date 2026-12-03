@@ -1,76 +1,92 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=bd931a56" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=043c2560" />
-  <img width="100%" alt="Poster buronan: Sonny Rilman, fullstack developer, bounty B35.000.000" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=bd931a56" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=0196e51e" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=a2a53351" />
+  <img width="100%" alt="Siaran langsung: Sonny Rilman, nomor 7, fullstack developer" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=0196e51e" />
 </picture>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sonnyrilman">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-E0CDA4?style=flat-square&logo=linkedin&logoColor=3A2914&labelColor=E0CDA4" />
+    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-DA291C?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=DA291C" />
   </a>
-  &nbsp;&nbsp;
+  &nbsp;
   <a href="https://github.com/SonnyRilman?tab=repositories">
-    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-E0CDA4?style=flat-square&logo=github&logoColor=3A2914&labelColor=E0CDA4" />
+    <img alt="Repositories" src="https://img.shields.io/badge/Repositories-DA291C?style=for-the-badge&logo=github&logoColor=white&labelColor=DA291C" />
   </a>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=43a2f21b" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-light.svg?v=a07f5e49" />
-  <img width="100%" alt="01 — Catatan Buronan (tentang)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=43a2f21b" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=badc4ff0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-light.svg?v=a3618a8a" />
+  <img width="100%" alt="01 — Profil Pemain (tentang)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=badc4ff0" />
 </picture>
 
-Halo, saya Sonny. Bikin aplikasi web — kebanyakan Laravel dan React.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=653fc4de" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-light.svg?v=8df45a84" />
+  <img width="100%" alt="Profil pemain: Sonny Rilman, nomor 7, fullstack developer asal Indonesia" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=653fc4de" />
+</picture>
 
-Daripada panjang lebar soal diri sendiri, silakan lihat-lihat projectnya di bawah.
+Halo, saya Sonny — fullstack developer yang main di dua sisi lapangan: backend Laravel dan FastAPI, frontend React.
+
+Daripada panjang lebar soal diri sendiri, silakan lihat hasil pertandingannya di bawah.
 Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilman).
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-dark.svg?v=f1b04bd7" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-light.svg?v=4d5d3d52" />
-  <img width="100%" alt="02 — Perbekalan (stack)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-dark.svg?v=f1b04bd7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-light.svg?v=49e7d19a" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-dark.svg?v=059d9477" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-light.svg?v=ea9f5984" />
-  <img width="100%" alt="Backend: PHP, Laravel, Node.js, .NET, Python, FastAPI. Frontend: React, Next.js, TypeScript, JavaScript, Vite. Data & Tools: MySQL, Git, Postman, Streamlit." src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-dark.svg?v=059d9477" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-dark.svg?v=a2948622" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-light.svg?v=2032f233" />
+  <img width="100%" alt="02 — Susunan Pemain (stack)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-02-dark.svg?v=a2948622" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-dark.svg?v=7fd1982e" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-light.svg?v=8b1e77ea" />
-  <img width="100%" alt="03 — Harta Rampasan (project pilihan)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-dark.svg?v=7fd1982e" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-dark.svg?v=6b146d5c" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-light.svg?v=a38d59f9" />
+  <img width="100%" alt="Susunan pemain 4-3-3: MySQL, .NET, Laravel, PHP, Node.js, FastAPI, Python, TypeScript, JavaScript, React, Next.js. Cadangan: Git, Vite, Postman, Streamlit." src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stack-dark.svg?v=6b146d5c" />
 </picture>
 
-<p align="center">
-  <a href="https://github.com/SonnyRilman/Fullstack-Technical-Test"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-dark.svg?v=3b8b1e0d" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-light.svg?v=b1f946e1" />
-    <img width="49%" alt="Sales Prediction ML — sistem prediksi penjualan, React + FastAPI, diamankan JWT" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-dark.svg?v=3b8b1e0d" />
-  </picture></a>
-  <a href="https://github.com/SonnyRilman/GI-GUARD"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-dark.svg?v=8b430e40" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-light.svg?v=d3860952" />
-    <img width="49%" alt="GI-GUARD — audit dan monitoring aset produksi dengan pengenalan wajah dan Passkeys" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-dark.svg?v=8b430e40" />
-  </picture></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-light.svg?v=49e7d19a" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+</picture>
 
-<p align="center">
-  <a href="https://github.com/SonnyRilman/TransJogja"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-dark.svg?v=d08d60d2" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-light.svg?v=271ed413" />
-    <img width="49%" alt="TransJogja Navigator — rute bus terpendek dengan algoritma Dijkstra di atas Streamlit" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-dark.svg?v=d08d60d2" />
-  </picture></a>
-  <a href="https://github.com/SonnyRilman/sisrek_frontend"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-dark.svg?v=0b90ab5e" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-light.svg?v=cad4196a" />
-    <img width="49%" alt="SRWK Wisata Kapuas — rekomendasi destinasi wisata dengan hybrid filtering" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-dark.svg?v=0b90ab5e" />
-  </picture></a>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-dark.svg?v=e14c33de" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-light.svg?v=84c570f5" />
+  <img width="100%" alt="03 — Hasil Pertandingan (project pilihan)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-dark.svg?v=e14c33de" />
+</picture>
+
+<a href="https://github.com/SonnyRilman/Fullstack-Technical-Test"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-dark.svg?v=c433d52d" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-light.svg?v=c0d05ca1" />
+  <img width="100%" alt="Sales Prediction ML — sistem prediksi penjualan, React + FastAPI, diamankan JWT" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-dark.svg?v=c433d52d" />
+</picture></a>
+
+<a href="https://github.com/SonnyRilman/GI-GUARD"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-dark.svg?v=158724dc" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-light.svg?v=6d6a76aa" />
+  <img width="100%" alt="GI-GUARD — audit dan monitoring aset produksi dengan pengenalan wajah dan Passkeys" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-02-dark.svg?v=158724dc" />
+</picture></a>
+
+<a href="https://github.com/SonnyRilman/TransJogja"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-dark.svg?v=3c1f7888" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-light.svg?v=7726d666" />
+  <img width="100%" alt="TransJogja Navigator — rute bus terpendek dengan algoritma Dijkstra di atas Streamlit" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-03-dark.svg?v=3c1f7888" />
+</picture></a>
+
+<a href="https://github.com/SonnyRilman/sisrek_frontend"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-dark.svg?v=0b419b64" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-light.svg?v=048ca714" />
+  <img width="100%" alt="SRWK Wisata Kapuas — rekomendasi destinasi wisata dengan hybrid filtering" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-04-dark.svg?v=0b419b64" />
+</picture></a>
 
 <details>
-  <summary><samp><b>&nbsp;Rampasan lainnya</b></samp></summary>
+  <summary><samp><b>&nbsp;Pertandingan lainnya</b></samp></summary>
   <br />
 
 | Project | Deskripsi | Stack |
@@ -85,23 +101,47 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-dark.svg?v=9a5d42a1" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-light.svg?v=f97b154a" />
-  <img width="100%" alt="04 — Log Pose (aktivitas)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-dark.svg?v=9a5d42a1" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-light.svg?v=49e7d19a" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-dark.svg?v=aa3f42fb" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-light.svg?v=a21f2a5a" />
-  <img width="100%" alt="Komposisi bahasa pada repositori publik" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-dark.svg?v=aa3f42fb" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-dark.svg?v=9d123102" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-light.svg?v=24273051" />
+  <img width="100%" alt="04 — Statistik Laga (aktivitas)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-04-dark.svg?v=9d123102" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-dark.svg?v=c1306db1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-light.svg?v=d5478074" />
+  <img width="100%" alt="Penguasaan bola: komposisi bahasa pada repositori publik" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-dark.svg?v=c1306db1" />
 </picture>
 
 <p align="center">
   <img width="100%" alt="Grafik kontribusi" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/output/snake.svg" />
 </p>
 
-<img width="100%" alt="" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/rule.svg?v=7d2df0be" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-light.svg?v=49e7d19a" />
+  <img width="100%" alt="" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
+</picture>
 
-<p align="center">
-  <samp>Terbuka untuk kolaborasi &#183; <a href="https://www.linkedin.com/in/sonnyrilman">LinkedIn</a></samp>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-05-dark.svg?v=5cb59dd9" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-05-light.svg?v=692f4015" />
+  <img width="100%" alt="05 — Lemari Trofi (pencapaian)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-05-dark.svg?v=5cb59dd9" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-light.svg?v=01063fab" />
+  <img width="100%" alt="Lemari trofi dari data GitHub: repositori, bahasa terbanyak, bintang, musim, dan pengikut" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=0d548907" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-light.svg?v=c7fab8a7" />
+  <img width="100%" alt="Glory glory, code united — Sonny Rilman terbuka untuk kolaborasi, hubungi lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=0d548907" />
+</picture>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="52" viewBox="0 0 1200 52" role="img" aria-label="GLORY GLORY, CODE UNITED · BURSA TRANSFER: SONNY RILMAN TERBUKA UNTUK KOLABORASI · LARAVEL · REACT · TYPESCRIPT · FASTAPI · HUBUNGI LEWAT LINKEDIN">
+  <defs>
+    <clipPath id="bar"><rect x="1" y="1" width="1198" height="50" rx="8"/></clipPath>
+    <clipPath id="lane"><rect x="176" y="0" width="1024" height="52"/></clipPath>
+  </defs>
+  <g clip-path="url(#bar)">
+    <rect width="1200" height="52" fill="#FFFFFF"/>
+    <g clip-path="url(#lane)">
+      <g>
+      <text x="200" y="32" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#111318" xml:space="preserve">GLORY GLORY, CODE UNITED<tspan fill="#DA291C">  ●  </tspan>BURSA TRANSFER: SONNY RILMAN TERBUKA UNTUK KOLABORASI<tspan fill="#DA291C">  ●  </tspan>LARAVEL<tspan fill="#DA291C">  ●  </tspan>REACT<tspan fill="#DA291C">  ●  </tspan>TYPESCRIPT<tspan fill="#DA291C">  ●  </tspan>FASTAPI<tspan fill="#DA291C">  ●  </tspan>HUBUNGI LEWAT LINKEDIN</text>
+      <text x="2204" y="32" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#111318" xml:space="preserve">GLORY GLORY, CODE UNITED<tspan fill="#DA291C">  ●  </tspan>BURSA TRANSFER: SONNY RILMAN TERBUKA UNTUK KOLABORASI<tspan fill="#DA291C">  ●  </tspan>LARAVEL<tspan fill="#DA291C">  ●  </tspan>REACT<tspan fill="#DA291C">  ●  </tspan>TYPESCRIPT<tspan fill="#DA291C">  ●  </tspan>FASTAPI<tspan fill="#DA291C">  ●  </tspan>HUBUNGI LEWAT LINKEDIN</text>
+      <text x="4208" y="32" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="1.5" fill="#111318" xml:space="preserve">GLORY GLORY, CODE UNITED<tspan fill="#DA291C">  ●  </tspan>BURSA TRANSFER: SONNY RILMAN TERBUKA UNTUK KOLABORASI<tspan fill="#DA291C">  ●  </tspan>LARAVEL<tspan fill="#DA291C">  ●  </tspan>REACT<tspan fill="#DA291C">  ●  </tspan>TYPESCRIPT<tspan fill="#DA291C">  ●  </tspan>FASTAPI<tspan fill="#DA291C">  ●  </tspan>HUBUNGI LEWAT LINKEDIN</text>
+        <animateTransform attributeName="transform" type="translate" from="0 0" to="-2004 0" dur="28.6s" repeatCount="indefinite"/>
+      </g>
+    </g>
+    <polygon points="0,0 176,0 160,52 0,52" fill="#DA291C"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="50" rx="8" fill="none" stroke="#DCDFE4" stroke-width="1.5"/>
+  <text x="84" y="33" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" font-style="italic" letter-spacing="2" fill="#FFFFFF">TRANSFER</text>
+</svg>

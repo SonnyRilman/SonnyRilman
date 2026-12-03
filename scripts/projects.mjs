@@ -36,45 +36,55 @@ export const PROJECTS = [
   },
 ];
 
-// `slug` mengikuti nama berkas di paket simple-icons; lambangnya diambil saat
-// build lalu digambar ulang dengan warna tinta, bukan warna merek, supaya
-// menyatu dengan kertasnya.
-export const STACK = [
-  {
-    label: "Backend",
-    items: [
-      { name: "PHP", slug: "php" },
-      { name: "Laravel", slug: "laravel" },
-      { name: "Node.js", slug: "nodedotjs" },
-      { name: ".NET", slug: "dotnet" },
-      { name: "Python", slug: "python" },
-      { name: "FastAPI", slug: "fastapi" },
-    ],
-  },
-  {
-    label: "Frontend",
-    items: [
-      { name: "React", slug: "react" },
-      { name: "Next.js", slug: "nextdotjs" },
-      { name: "TypeScript", slug: "typescript" },
-      { name: "JavaScript", slug: "javascript" },
-      { name: "Vite", slug: "vite" },
-    ],
-  },
-  {
-    label: "Data & Tools",
-    items: [
-      { name: "MySQL", slug: "mysql" },
-      { name: "Git", slug: "git" },
-      { name: "Postman", slug: "postman" },
-      { name: "Streamlit", slug: "streamlit" },
-    ],
-  },
+// Stack disusun sebagai susunan pemain 4-3-3. `slug` mengikuti nama berkas di
+// paket simple-icons; lambangnya diambil saat build lalu digambar dengan warna
+// tinta, bukan warna merek, supaya menyatu dengan grafisnya.
+// Nomor 7 sengaja tidak dipakai: itu nomor punggung pemiliknya.
+export const FORMATION = "4-3-3";
+
+export const LINEUP = [
+  { number: 1, name: "MySQL", slug: "mysql", position: "GK" },
+  { number: 2, name: ".NET", slug: "dotnet", position: "DEF" },
+  { number: 5, name: "Laravel", slug: "laravel", position: "DEF" },
+  { number: 4, name: "PHP", slug: "php", position: "DEF" },
+  { number: 3, name: "Node.js", slug: "nodedotjs", position: "DEF" },
+  { number: 6, name: "FastAPI", slug: "fastapi", position: "MID" },
+  { number: 8, name: "Python", slug: "python", position: "MID" },
+  { number: 10, name: "TypeScript", slug: "typescript", position: "MID" },
+  { number: 11, name: "JavaScript", slug: "javascript", position: "FWD" },
+  { number: 9, name: "React", slug: "react", position: "FWD" },
+  { number: 17, name: "Next.js", slug: "nextdotjs", position: "FWD" },
+];
+
+export const BENCH = [
+  { number: 12, name: "Git", slug: "git" },
+  { number: 14, name: "Vite", slug: "vite" },
+  { number: 18, name: "Postman", slug: "postman" },
+  { number: 20, name: "Streamlit", slug: "streamlit" },
 ];
 
 export const SECTIONS = [
-  { file: "sec-01", number: "01", title: "CATATAN BURONAN", subtitle: "tentang" },
-  { file: "sec-02", number: "02", title: "PERBEKALAN", subtitle: "stack" },
-  { file: "sec-03", number: "03", title: "HARTA RAMPASAN", subtitle: "project pilihan" },
-  { file: "sec-04", number: "04", title: "LOG POSE", subtitle: "aktivitas" },
+  { file: "sec-01", number: "01", title: "PROFIL PEMAIN", subtitle: "tentang" },
+  { file: "sec-02", number: "02", title: "SUSUNAN PEMAIN", subtitle: "stack" },
+  { file: "sec-03", number: "03", title: "HASIL PERTANDINGAN", subtitle: "project pilihan" },
+  { file: "sec-04", number: "04", title: "STATISTIK LAGA", subtitle: "aktivitas" },
+  { file: "sec-05", number: "05", title: "LEMARI TROFI", subtitle: "pencapaian" },
+];
+
+export const PROFILE = {
+  name: "Sonny Rilman",
+  shirtName: "RILMAN",
+  position: "Fullstack Developer",
+  origin: "Indonesia",
+  quote: "Dan Rilman menuntaskannya dengan deploy di menit-menit akhir — seisi stadion berdiri!",
+};
+
+export const TICKER = [
+  "GLORY GLORY, CODE UNITED",
+  "BURSA TRANSFER: SONNY RILMAN TERBUKA UNTUK KOLABORASI",
+  "LARAVEL",
+  "REACT",
+  "TYPESCRIPT",
+  "FASTAPI",
+  "HUBUNGI LEWAT LINKEDIN",
 ];
