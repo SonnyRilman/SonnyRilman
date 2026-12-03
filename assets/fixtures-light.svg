@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Jadwal dan hasil: sigap-assets, .nettraning, project_gaabut, sisrek, sisrek_haircare. Form lima minggu: L D L L D">
+  <rect x="1" y="1" width="1198" height="358" rx="10" fill="#FFFFFF" stroke="#DCDFE4" stroke-width="1.5"/>
+
+  <text x="36" y="52" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" font-style="italic" letter-spacing="1" fill="#111318">JADWAL &amp; HASIL</text>
+  <text x="974" y="51" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="3" fill="#5B616B">FORM</text>
+  <circle cx="1005" cy="46" r="14" fill="#DA291C"/>
+  <text x="1005" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
+  <circle cx="1041" cy="46" r="14" fill="#8A919C"/>
+  <text x="1041" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">D</text>
+  <circle cx="1077" cy="46" r="14" fill="#DA291C"/>
+  <text x="1077" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
+  <circle cx="1113" cy="46" r="14" fill="#DA291C"/>
+  <text x="1113" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
+  <circle cx="1149" cy="46" r="14" fill="#8A919C"/>
+  <text x="1149" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">D</text>
+  <rect x="36" y="66" width="1128" height="3" fill="#DA291C"/>
+
+  <text x="36" y="116" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5B616B">06.11.2026</text>
+  <text x="176" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">SNY</text>
+  <text x="224" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="bold" fill="#DA291C">vs</text>
+  <text x="254" y="116" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">sigap-assets</text>
+  <text x="860" y="116" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#B88A00">—</text>
+  <rect x="1104" y="97" width="60" height="26" rx="4" fill="#F3F4F6"/>
+  <text x="1134" y="116" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#5B616B">FT</text>
+  <line x1="36" y1="134" x2="1164" y2="134" stroke="#DCDFE4"/>
+  <text x="36" y="164" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5B616B">02.07.2026</text>
+  <text x="176" y="164" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">SNY</text>
+  <text x="224" y="164" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="bold" fill="#DA291C">vs</text>
+  <text x="254" y="164" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">.nettraning</text>
+  <text x="860" y="164" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#B88A00">HTML</text>
+  <rect x="1104" y="145" width="60" height="26" rx="4" fill="#F3F4F6"/>
+  <text x="1134" y="164" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#5B616B">FT</text>
+  <line x1="36" y1="182" x2="1164" y2="182" stroke="#DCDFE4"/>
+  <text x="36" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5B616B">16.05.2026</text>
+  <text x="176" y="212" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">SNY</text>
+  <text x="224" y="212" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="bold" fill="#DA291C">vs</text>
+  <text x="254" y="212" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">project_gaabut</text>
+  <text x="860" y="212" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#B88A00">C#</text>
+  <rect x="1104" y="193" width="60" height="26" rx="4" fill="#F3F4F6"/>
+  <text x="1134" y="212" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#5B616B">FT</text>
+  <line x1="36" y1="230" x2="1164" y2="230" stroke="#DCDFE4"/>
+  <text x="36" y="260" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5B616B">26.04.2026</text>
+  <text x="176" y="260" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">SNY</text>
+  <text x="224" y="260" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="bold" fill="#DA291C">vs</text>
+  <text x="254" y="260" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">sisrek</text>
+  <text x="860" y="260" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#B88A00">TYPESCRIPT</text>
+  <rect x="1104" y="241" width="60" height="26" rx="4" fill="#F3F4F6"/>
+  <text x="1134" y="260" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#5B616B">FT</text>
+  <line x1="36" y1="278" x2="1164" y2="278" stroke="#DCDFE4"/>
+  <text x="36" y="308" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" fill="#5B616B">18.04.2026</text>
+  <text x="176" y="308" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">SNY</text>
+  <text x="224" y="308" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" font-style="italic" font-weight="bold" fill="#DA291C">vs</text>
+  <text x="254" y="308" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" fill="#111318">sisrek_haircare</text>
+  <text x="860" y="308" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#B88A00">JAVASCRIPT</text>
+  <rect x="1104" y="289" width="60" height="26" rx="4" fill="#F3F4F6"/>
+  <text x="1134" y="308" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#5B616B">FT</text>
+  <line x1="36" y1="326" x2="1164" y2="326" stroke="#DCDFE4"/>
+</svg>

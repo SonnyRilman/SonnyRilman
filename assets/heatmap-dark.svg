@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Peta panas kontribusi: 129 kontribusi dalam setahun terakhir">
+  <defs>
+    <filter id="heat" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 1 0  0 0 0 1 0  0 0 0 1 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0 0.62 0.86 1 1"/>
+        <feFuncG type="table" tableValues="0 0.06 0.16 0.6 0.92"/>
+        <feFuncB type="table" tableValues="0 0.04 0.1 0.1 0.25"/>
+        <feFuncA type="table" tableValues="0 0.6 0.78 0.88 0.95"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="ramp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9E1009"/>
+      <stop offset="0.5" stop-color="#DB2A1A"/>
+      <stop offset="0.8" stop-color="#FF991A"/>
+      <stop offset="1" stop-color="#FFEB40"/>
+    </linearGradient>
+    <clipPath id="field"><rect x="36" y="88" width="1128" height="300" rx="6"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1198" height="468" rx="10" fill="#14161C" stroke="#2B303A" stroke-width="1.5"/>
+
+  <text x="36" y="52" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" font-style="italic" letter-spacing="1" fill="#F4F4F5">PETA PANAS</text>
+  <text x="1164" y="52" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" letter-spacing="1.5" fill="#9CA3AF">129 kontribusi setahun terakhir</text>
+  <rect x="36" y="66" width="1128" height="3" fill="#DA291C"/>
+
+  <g clip-path="url(#field)">
+    <g>
+    <rect x="36.0" y="88" width="112.8" height="300" fill="#236B30"/>
+    <rect x="148.8" y="88" width="112.8" height="300" fill="#1F5E2A"/>
+    <rect x="261.6" y="88" width="112.8" height="300" fill="#236B30"/>
+    <rect x="374.4" y="88" width="112.8" height="300" fill="#1F5E2A"/>
+    <rect x="487.2" y="88" width="112.8" height="300" fill="#236B30"/>
+    <rect x="600.0" y="88" width="112.8" height="300" fill="#1F5E2A"/>
+    <rect x="712.8" y="88" width="112.8" height="300" fill="#236B30"/>
+    <rect x="825.6" y="88" width="112.8" height="300" fill="#1F5E2A"/>
+    <rect x="938.4" y="88" width="112.8" height="300" fill="#236B30"/>
+    <rect x="1051.2" y="88" width="112.8" height="300" fill="#1F5E2A"/>
+    <g fill="none" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="2">
+      <rect x="42" y="94" width="1116" height="288"/>
+      <line x1="600" y1="94" x2="600" y2="382"/>
+      <circle cx="600" cy="238" r="98.3"/>
+      <rect x="42.0" y="149.1" width="177.3" height="177.8"/>
+      <rect x="980.7" y="149.1" width="177.3" height="177.8"/>
+      <rect x="42.0" y="197.6" width="59.1" height="80.7"/>
+      <rect x="1098.9" y="197.6" width="59.1" height="80.7"/>
+    </g>
+    <circle cx="600" cy="238" r="3" fill="#FFFFFF" fill-opacity="0.8"/>
+  </g>
+    <g fill="#FFFFFF" filter="url(#heat)"><circle cx="58.0" cy="155.3" r="17" fill-opacity="1"/><circle cx="58.0" cy="196.7" r="17" fill-opacity="0.6"/><circle cx="58.0" cy="238.0" r="17" fill-opacity="0.6"/><circle cx="58.0" cy="279.3" r="17" fill-opacity="0.6"/><circle cx="58.0" cy="320.7" r="17" fill-opacity="0.4"/><circle cx="78.8" cy="320.7" r="17" fill-opacity="0.6"/><circle cx="99.7" cy="155.3" r="17" fill-opacity="0.4"/><circle cx="99.7" cy="279.3" r="17" fill-opacity="0.4"/><circle cx="224.8" cy="238.0" r="17" fill-opacity="0.6"/><circle cx="245.6" cy="155.3" r="17" fill-opacity="0.6"/><circle cx="266.5" cy="155.3" r="17" fill-opacity="0.6"/><circle cx="349.8" cy="114.0" r="17" fill-opacity="0.8"/><circle cx="349.8" cy="155.3" r="17" fill-opacity="0.6"/><circle cx="349.8" cy="196.7" r="17" fill-opacity="0.6"/><circle cx="349.8" cy="238.0" r="17" fill-opacity="0.6"/><circle cx="349.8" cy="279.3" r="17" fill-opacity="1"/><circle cx="349.8" cy="320.7" r="17" fill-opacity="0.4"/><circle cx="349.8" cy="362.0" r="17" fill-opacity="0.6"/><circle cx="370.7" cy="114.0" r="17" fill-opacity="0.8"/><circle cx="370.7" cy="196.7" r="17" fill-opacity="0.6"/><circle cx="370.7" cy="238.0" r="17" fill-opacity="0.4"/><circle cx="391.5" cy="279.3" r="17" fill-opacity="0.4"/><circle cx="412.4" cy="114.0" r="17" fill-opacity="0.4"/><circle cx="412.4" cy="196.7" r="17" fill-opacity="1"/><circle cx="412.4" cy="238.0" r="17" fill-opacity="0.6"/><circle cx="412.4" cy="320.7" r="17" fill-opacity="0.4"/><circle cx="412.4" cy="362.0" r="17" fill-opacity="1"/><circle cx="433.2" cy="114.0" r="17" fill-opacity="0.4"/><circle cx="433.2" cy="155.3" r="17" fill-opacity="0.6"/><circle cx="433.2" cy="238.0" r="17" fill-opacity="0.6"/><circle cx="454.1" cy="196.7" r="17" fill-opacity="0.4"/><circle cx="454.1" cy="362.0" r="17" fill-opacity="0.4"/><circle cx="495.8" cy="114.0" r="17" fill-opacity="0.6"/><circle cx="537.5" cy="362.0" r="17" fill-opacity="0.4"/><circle cx="683.4" cy="279.3" r="17" fill-opacity="0.6"/><circle cx="808.5" cy="238.0" r="17" fill-opacity="1"/><circle cx="1058.6" cy="320.7" r="17" fill-opacity="0.6"/><circle cx="1142.0" cy="279.3" r="17" fill-opacity="0.8"/></g>
+  </g>
+  <text x="141.4" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Jan</text>
+  <text x="245.6" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Feb</text>
+  <text x="329.0" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Mar</text>
+  <text x="412.4" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Apr</text>
+  <text x="495.8" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Mei</text>
+  <text x="600.0" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Jun</text>
+  <text x="683.4" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Jul</text>
+  <text x="766.8" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Agu</text>
+  <text x="871.0" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Sep</text>
+  <text x="954.4" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Okt</text>
+  <text x="1058.6" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Nov</text>
+  <text x="1142.0" y="412" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">Des</text>
+
+  <text x="964" y="452" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">sepi</text>
+  <rect x="974" y="442" width="150" height="10" rx="5" fill="url(#ramp)"/>
+  <text x="1134" y="452" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#9CA3AF">ramai</text>
+</svg>

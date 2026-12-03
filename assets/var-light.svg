@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-label="Tinjauan VAR: bulan tersibuk Mar 2026 · 40, hari paling produktif Rabu, rekor beruntun 8 hari, hari aktif setahun 38 hari, kontribusi setahun 129, repo tertua Projek_Platfrom (2023)">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.035"/></pattern>
+    <clipPath id="screen"><rect x="1" y="1" width="1198" height="328" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="1200" height="330" fill="#0B1410"/>
+    <rect width="1200" height="330" fill="url(#scan)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="328" rx="10" fill="none" stroke="#DCDFE4" stroke-width="1.5"/>
+  <path d="M24 46V24H46" fill="none" stroke="#8FE3A6" stroke-width="3"/><path d="M1176 46V24H1154" fill="none" stroke="#8FE3A6" stroke-width="3"/><path d="M24 284V306H46" fill="none" stroke="#8FE3A6" stroke-width="3"/><path d="M1176 284V306H1154" fill="none" stroke="#8FE3A6" stroke-width="3"/>
+
+  <circle cx="64" cy="54" r="7" fill="#DA291C"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  <text x="80" y="60" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="14" font-weight="bold" letter-spacing="4" fill="#F4F4F5">TINJAUAN VAR</text>
+  <text x="1140" y="60" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" letter-spacing="2" fill="#8FE3A6">REPLAY &#183; 365 HARI</text>
+
+  <text x="60" y="112" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">BULAN TERSIBUK</text>
+  <text x="60" y="144" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">Mar 2026 · 40</text>
+  <text x="430" y="112" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">HARI PALING PRODUKTIF</text>
+  <text x="430" y="144" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">Rabu</text>
+  <text x="800" y="112" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">REKOR BERUNTUN</text>
+  <text x="800" y="144" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">8 hari</text>
+  <text x="60" y="188" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">HARI AKTIF SETAHUN</text>
+  <text x="60" y="220" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">38 hari</text>
+  <text x="430" y="188" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">KONTRIBUSI SETAHUN</text>
+  <text x="430" y="220" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">129</text>
+  <text x="800" y="188" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#8FE3A6">REPO TERTUA</text>
+  <text x="800" y="220" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" fill="#F4F4F5">Projek_Platfrom (2023)</text>
+
+  <rect x="60" y="268" width="1080" height="34" rx="4" fill="#1F9D55"/>
+  <text x="600" y="291" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="4" fill="#FFFFFF">KEPUTUSAN WASIT: GOL SAH &#10003; LANJUTKAN NGODING</text>
+</svg>

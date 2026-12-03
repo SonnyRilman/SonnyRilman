@@ -31,6 +31,33 @@ const SHIRT = 7;
 
 /* ---------------------------------------------------------------- data --- */
 
+// Kalender kontribusi diambil dari halaman publiknya, bukan GraphQL: GraphQL
+// butuh token bahkan untuk data publik, sedangkan build lokal berjalan tanpa
+// token. Jumlah per hari ada di tooltip yang menunjuk sel lewat atribut `for`.
+async function fetchCalendar() {
+  const res = await fetch(`https://github.com/users/${USER}/contributions`, {
+    headers: { "User-Agent": `${USER}-profile` },
+  });
+  if (!res.ok) throw new Error(`Gagal mengambil kalender kontribusi: ${res.status}`);
+  const html = await res.text();
+
+  const counts = new Map();
+  for (const [, id, label] of html.matchAll(/<tool-tip[^>]*for="([^"]+)"[^>]*>([^<]*)<\/tool-tip>/g)) {
+    const match = /^([\d,]+) contribution/.exec(label);
+    counts.set(id, match ? Number(match[1].replace(/,/g, "")) : 0);
+  }
+
+  const days = [];
+  for (const [tag] of html.matchAll(/<td[^>]*ContributionCalendar-day[^>]*>/g)) {
+    const date = /data-date="([^"]+)"/.exec(tag)?.[1];
+    const id = /id="([^"]+)"/.exec(tag)?.[1];
+    const level = Number(/data-level="(\d)"/.exec(tag)?.[1] ?? 0);
+    if (date) days.push({ date, level, count: counts.get(id) ?? (level > 0 ? 1 : 0) });
+  }
+  if (days.length === 0) throw new Error("Kalender kontribusi kosong — format halamannya mungkin berubah");
+  return days.sort((a, b) => a.date.localeCompare(b.date));
+}
+
 async function collect() {
   const profile = await api(`/users/${USER}`, USER);
   const repos = [];
@@ -73,11 +100,18 @@ async function collect() {
   // Tanggal laga terakhir diambil dari push terakhir ke repo lain, bukan dari
   // tanggal build: repo profil ini sendiri di-commit tiap hari oleh workflow,
   // dan tanggal build akan membuat aset berubah setiap hari tanpa alasan.
-  const lastPush = owned
+  const played = owned
     .filter((repo) => repo.name !== USER)
-    .map((repo) => repo.pushed_at)
-    .sort()
-    .at(-1);
+    .sort((a, b) => b.pushed_at.localeCompare(a.pushed_at));
+  const slim = (repo) => ({
+    name: repo.name,
+    url: repo.html_url,
+    description: repo.description,
+    language: repo.language,
+    pushedAt: repo.pushed_at,
+    createdAt: repo.created_at,
+  });
+  const oldest = [...played].sort((a, b) => a.created_at.localeCompare(b.created_at))[0];
 
   return {
     repoCount: owned.length,
@@ -86,7 +120,10 @@ async function collect() {
     languageCount: bytes.size,
     followers: profile.followers,
     debut: new Date(profile.created_at).getUTCFullYear(),
-    lastPush,
+    lastPush: played[0]?.pushed_at,
+    recent: played.slice(0, 5).map(slim),
+    oldest: oldest ? slim(oldest) : null,
+    calendar: await fetchCalendar(),
   };
 }
 
@@ -181,6 +218,23 @@ function rain(W, H, t) {
         <animateTransform attributeName="transform" type="translate" from="0 0" to="${-drift} ${H}" dur="0.8s" repeatCount="indefinite"/>
       </g>
     </g>`;
+}
+
+// Setiap putaran, papan skor menunjukkan skor lama di paruh pertama lalu
+// berganti ke skor sekarang tepat saat banner GOL meluncur lewat.
+const GOAL_CYCLE = 9;
+
+function goalBanner(W, cycle, t) {
+  const keyTimes = "0;0.5;0.53;0.7;0.74;1";
+  return `<g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="${keyTimes}" dur="${cycle}s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-120 0;-120 0;0 0;0 0;120 0;120 0" keyTimes="${keyTimes}" dur="${cycle}s" repeatCount="indefinite"/>
+      <polygon points="${W / 2 - 300},196 ${W / 2 + 320},196 ${W / 2 + 300},290 ${W / 2 - 320},290" fill="${t.red}" filter="url(#shadow)"/>
+      <polygon points="${W / 2 - 300},196 ${W / 2 + 320},196 ${W / 2 + 316},206 ${W / 2 - 302},206" fill="${t.gold}"/>
+      <text x="${W / 2}" y="266" text-anchor="middle" font-family="${SANS}" font-size="64" font-weight="bold" font-style="italic" letter-spacing="6" fill="#FFFFFF">GOOOL!</text>
+    </g>
+  </g>`;
 }
 
 function renderHero({ repoCount, avatar, lastPush }, t) {
@@ -286,7 +340,9 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
     <rect x="124" y="32" width="78" height="40" fill="${t.panel}"/>
     <text x="163" y="58" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="bold" letter-spacing="2" fill="${t.ink}">SNY</text>
     <rect x="202" y="32" width="92" height="40" fill="${t.gold}"/>
-    <text x="248" y="59" text-anchor="middle" font-family="${SANS}" font-size="20" font-weight="bold" fill="#111111">${escapeXml(score)}</text>
+    <text x="248" y="59" text-anchor="middle" font-family="${SANS}" font-size="20" font-weight="bold" fill="#111111">${Math.max(repoCount - 1, 0)} - 0<animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="${GOAL_CYCLE}s" calcMode="discrete" repeatCount="indefinite"/></text>
+    <text x="248" y="59" text-anchor="middle" font-family="${SANS}" font-size="20" font-weight="bold" fill="#111111" opacity="0">${escapeXml(score)}<animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="${GOAL_CYCLE}s" calcMode="discrete" repeatCount="indefinite"/></text>
+    <rect x="202" y="32" width="92" height="40" fill="#FFFFFF" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.5;0.51;0.58;1" dur="${GOAL_CYCLE}s" repeatCount="indefinite"/></rect>
     <rect x="294" y="32" width="78" height="40" fill="${t.panel}"/>
     <text x="333" y="58" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="bold" letter-spacing="2" fill="${t.ink}">BUG</text>
     <rect x="372" y="32" width="80" height="40" fill="${t.panelAlt}"/>
@@ -299,6 +355,8 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
     <rect x="${W - 268}" y="32" width="228" height="40" rx="20" fill="${t.panel}" fill-opacity="0.92"/>
     <text x="${W - 154}" y="57" text-anchor="middle" font-family="${MONO}" font-size="13" letter-spacing="1" fill="${t.ink}">github.com/${escapeXml(USER)}</text>
   </g>
+
+  ${goalBanner(W, GOAL_CYCLE, t)}
 
   <g filter="url(#shadow)">
     <rect x="${lower.x}" y="${lower.y}" width="126" height="126" fill="${t.red}"/>
@@ -683,6 +741,301 @@ ${cups}
 `;
 }
 
+/* -------------------------------------------------------------- peta panas --- */
+
+// Kalender kontribusi setahun digelar di atas lapangan seperti heatmap pemain
+// di siaran: minggu dari kiri ke kanan, hari dari atas ke bawah. Titik-titiknya
+// dikaburkan, lalu tingkat kepekatannya dipetakan ke gradasi merah–kuning,
+// jadi hari yang ramai menyala dan minggu yang sepi tetap rumput.
+const BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+
+function renderHeatmap({ calendar }, t) {
+  const W = 1200;
+  const H = 470;
+  const field = { x: 36, y: 88, w: W - 72, h: 300 };
+  const startDow = new Date(`${calendar[0].date}T00:00:00Z`).getUTCDay();
+  const cols = Math.ceil((calendar.length + startDow) / 7);
+  const colX = (col) => field.x + 22 + (col * (field.w - 44)) / Math.max(cols - 1, 1);
+  const total = calendar.reduce((sum, day) => sum + day.count, 0);
+  const strength = [0, 0.4, 0.6, 0.8, 1];
+
+  const spots = calendar
+    .map((day, i) => {
+      if (day.level === 0) return "";
+      const col = Math.floor((i + startDow) / 7);
+      const dow = (i + startDow) % 7;
+      const cy = field.y + 26 + (dow * (field.h - 52)) / 6;
+      return `<circle cx="${colX(col).toFixed(1)}" cy="${cy.toFixed(1)}" r="17" fill-opacity="${strength[day.level]}"/>`;
+    })
+    .join("");
+
+  const months = calendar
+    .map((day, i) => ({ day, col: Math.floor((i + startDow) / 7) }))
+    .filter(({ day }, i) => i > 3 && day.date.endsWith("-01"))
+    .map(({ day, col }) => `<text x="${colX(col).toFixed(1)}" y="${field.y + field.h + 24}" text-anchor="middle" font-family="${MONO}" font-size="11" fill="${t.inkSoft}">${BULAN[Number(day.date.slice(5, 7)) - 1]}</text>`)
+    .join("\n  ");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Peta panas kontribusi: ${total} kontribusi dalam setahun terakhir">
+  <defs>
+    <filter id="heat" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="11"/>
+      <feColorMatrix type="matrix" values="0 0 0 1 0  0 0 0 1 0  0 0 0 1 0  0 0 0 1 0"/>
+      <feComponentTransfer>
+        <feFuncR type="table" tableValues="0 0.62 0.86 1 1"/>
+        <feFuncG type="table" tableValues="0 0.06 0.16 0.6 0.92"/>
+        <feFuncB type="table" tableValues="0 0.04 0.1 0.1 0.25"/>
+        <feFuncA type="table" tableValues="0 0.6 0.78 0.88 0.95"/>
+      </feComponentTransfer>
+    </filter>
+    <linearGradient id="ramp" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9E1009"/>
+      <stop offset="0.5" stop-color="#DB2A1A"/>
+      <stop offset="0.8" stop-color="#FF991A"/>
+      <stop offset="1" stop-color="#FFEB40"/>
+    </linearGradient>
+    <clipPath id="field"><rect x="${field.x}" y="${field.y}" width="${field.w}" height="${field.h}" rx="6"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="${t.panel}" stroke="${t.line}" stroke-width="1.5"/>
+
+  <text x="36" y="52" font-family="${SANS}" font-size="22" font-weight="bold" font-style="italic" letter-spacing="1" fill="${t.ink}">PETA PANAS</text>
+  <text x="${W - 36}" y="52" text-anchor="end" font-family="${MONO}" font-size="13" letter-spacing="1.5" fill="${t.inkSoft}">${total} kontribusi setahun terakhir</text>
+  <rect x="36" y="66" width="${W - 72}" height="3" fill="${t.red}"/>
+
+  <g clip-path="url(#field)">
+    ${pitch(field, t)}
+    <g fill="#FFFFFF" filter="url(#heat)">${spots}</g>
+  </g>
+  ${months}
+
+  <text x="${W - 236}" y="${H - 18}" text-anchor="end" font-family="${MONO}" font-size="11" fill="${t.inkSoft}">sepi</text>
+  <rect x="${W - 226}" y="${H - 28}" width="150" height="10" rx="5" fill="url(#ramp)"/>
+  <text x="${W - 66}" y="${H - 18}" font-family="${MONO}" font-size="11" fill="${t.inkSoft}">ramai</text>
+</svg>
+`;
+}
+
+/* ------------------------------------------------------- jadwal dan form --- */
+
+// Form lima minggu terakhir, dari yang terlama: menang kalau minggu itu aktif
+// tiga hari atau lebih, seri kalau satu-dua hari, kalah kalau kosong.
+function formGuide(calendar) {
+  const weeks = [];
+  for (let end = calendar.length; weeks.length < 5 && end > 0; end -= 7) {
+    const active = calendar.slice(Math.max(end - 7, 0), end).filter((day) => day.count > 0).length;
+    weeks.unshift(active >= 3 ? "W" : active > 0 ? "D" : "L");
+  }
+  return weeks;
+}
+
+const FORM_COLORS = { W: "#1F9D55", D: "#8A919C", L: "#DA291C" };
+
+function renderFixtures({ recent, calendar }, t) {
+  const W = 1200;
+  const top = 116;
+  const rowH = 48;
+  const H = top + recent.length * rowH + 4;
+  const form = formGuide(calendar);
+
+  const badges = form
+    .map((result, i) => {
+      const cx = W - 36 - 15 - (form.length - 1 - i) * 36;
+      return `<circle cx="${cx}" cy="46" r="14" fill="${FORM_COLORS[result]}"/>
+  <text x="${cx}" y="51" text-anchor="middle" font-family="${SANS}" font-size="13" font-weight="bold" fill="#FFFFFF">${result}</text>`;
+    })
+    .join("\n  ");
+
+  const rows = recent
+    .map((repo, i) => {
+      const y = top + i * rowH;
+      return `  <text x="36" y="${y}" font-family="${MONO}" font-size="13" fill="${t.inkSoft}">${formatDate(repo.pushedAt)}</text>
+  <text x="176" y="${y}" font-family="${SANS}" font-size="17" font-weight="bold" fill="${t.ink}">SNY</text>
+  <text x="224" y="${y}" font-family="${SANS}" font-size="14" font-style="italic" font-weight="bold" fill="${t.red}">vs</text>
+  <text x="254" y="${y}" font-family="${SANS}" font-size="17" font-weight="bold" fill="${t.ink}">${escapeXml(repo.name)}</text>
+  <text x="860" y="${y}" font-family="${MONO}" font-size="12" letter-spacing="2" fill="${t.gold}">${escapeXml((repo.language ?? "—").toUpperCase())}</text>
+  <rect x="${W - 96}" y="${y - 19}" width="60" height="26" rx="4" fill="${t.panelAlt}"/>
+  <text x="${W - 66}" y="${y}" text-anchor="middle" font-family="${MONO}" font-size="12" letter-spacing="2" fill="${t.inkSoft}">FT</text>
+  <line x1="36" y1="${y + 18}" x2="${W - 36}" y2="${y + 18}" stroke="${t.line}"/>`;
+    })
+    .join("\n");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Jadwal dan hasil: ${escapeXml(recent.map((r) => r.name).join(", "))}. Form lima minggu: ${form.join(" ")}">
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="${t.panel}" stroke="${t.line}" stroke-width="1.5"/>
+
+  <text x="36" y="52" font-family="${SANS}" font-size="22" font-weight="bold" font-style="italic" letter-spacing="1" fill="${t.ink}">JADWAL &amp; HASIL</text>
+  <text x="${W - 36 - form.length * 36 - 10}" y="51" text-anchor="end" font-family="${MONO}" font-size="12" letter-spacing="3" fill="${t.inkSoft}">FORM</text>
+  ${badges}
+  <rect x="36" y="66" width="${W - 72}" height="3" fill="${t.red}"/>
+
+${rows}
+</svg>
+`;
+}
+
+/* ------------------------------------------------------- pemain terbaik --- */
+
+function renderMotm({ recent }, t) {
+  const W = 1200;
+  const H = 190;
+  const repo = recent[0];
+  const lines = wrapText(repo.description ?? "Belum ada deskripsi — kodenya yang bicara.", 86).slice(0, 2);
+  const star = "M0-30 8.8-12.1 28.5-9.3 14.3 4.6 17.6 24.3 0 15 -17.6 24.3-14.3 4.6-28.5-9.3-8.8-12.1Z";
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Pemain terbaik laga: ${escapeXml(repo.name)}${repo.description ? ` — ${escapeXml(repo.description)}` : ""}">
+  <defs>
+    <clipPath id="card"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10"/></clipPath>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE38A"/>
+      <stop offset="0.5" stop-color="#E0AE2E"/>
+      <stop offset="1" stop-color="#A87A12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="${W}" height="${H}" fill="${t.panel}"/>
+    <rect width="210" height="${H}" fill="url(#gold)"/>
+    <polygon points="210,0 236,0 210,${H}" fill="#A87A12"/>
+  </g>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${t.gold}" stroke-opacity="0.6" stroke-width="2"/>
+
+  <path d="${star}" transform="translate(105 70)" fill="#FFFFFF" stroke="#7A5A0E" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="105" y="134" text-anchor="middle" font-family="${SANS}" font-size="15" font-weight="bold" letter-spacing="2" fill="#2A1E04">PEMAIN</text>
+  <text x="105" y="154" text-anchor="middle" font-family="${SANS}" font-size="15" font-weight="bold" letter-spacing="2" fill="#2A1E04">TERBAIK LAGA</text>
+
+  <text x="266" y="46" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.gold}">LAGA TERAKHIR &#183; ${formatDate(repo.pushedAt)}</text>
+  <text x="266" y="86" font-family="${SANS}" font-size="32" font-weight="bold" font-style="italic" fill="${t.ink}">${escapeXml(repo.name)}</text>
+${lines.map((line, i) => `  <text x="266" y="${118 + i * 24}" font-family="${SANS}" font-size="16.5" fill="${t.inkSoft}">${escapeXml(line)}</text>`).join("\n")}
+  <text x="${W - 36}" y="${H - 24}" text-anchor="end" font-family="${MONO}" font-size="12" letter-spacing="2" fill="${t.red}">${escapeXml((repo.language ?? "").toUpperCase())}${repo.language ? " &#183; " : ""}LIHAT REPO &#8594;</text>
+</svg>
+`;
+}
+
+/* ------------------------------------------------------------------ tiket --- */
+
+// Ajakan kontak berupa tiket masuk. Lekuk di garis sobek dibentuk langsung di
+// path tepinya, jadi latar halaman ikut terlihat di sana pada kedua tema.
+function renderTicket(t) {
+  const W = 1200;
+  const H = 230;
+  const cut = 900;
+  const r = 16;
+  const outline = `M${r} 1H${cut - r}A${r} ${r} 0 0 0 ${cut + r} 1H${W - r}A${r - 1} ${r - 1} 0 0 1 ${W - 1} ${r}V${H - r}A${r - 1} ${r - 1} 0 0 1 ${W - r} ${H - 1}H${cut + r}A${r} ${r} 0 0 0 ${cut - r} ${H - 1}H${r}A${r - 1} ${r - 1} 0 0 1 1 ${H - r}V${r}A${r - 1} ${r - 1} 0 0 1 ${r} 1Z`;
+
+  const random = mulberry32(707);
+  const bars = [];
+  for (let x = cut + 40; x < W - 40; ) {
+    const w = 1 + Math.floor(random() * 4);
+    if (random() > 0.35) bars.push(`<rect x="${x}" y="150" width="${w}" height="44" fill="${t.ink}"/>`);
+    x += w + 2;
+  }
+
+  const seats = [
+    ["TRIBUN", "TIMUR"],
+    ["BLOK", "FULLSTACK"],
+    ["BARIS", "07"],
+    ["KURSI", "07"],
+    ["KICK-OFF", "KAPAN SAJA"],
+  ];
+  const info = seats
+    .map(([label, value], i) => {
+      const x = 60 + i * 164;
+      return `  <text x="${x}" y="136" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">${label}</text>
+  <text x="${x}" y="162" font-family="${SANS}" font-size="19" font-weight="bold" fill="${t.ink}">${value}</text>`;
+    })
+    .join("\n");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tiket masuk: klik untuk menghubungi Sonny Rilman lewat LinkedIn">
+  <defs><clipPath id="ticket"><path d="${outline}"/></clipPath></defs>
+  <g clip-path="url(#ticket)">
+    <rect width="${W}" height="${H}" fill="${t.panel}"/>
+    <rect width="18" height="${H}" fill="${t.red}"/>
+    <rect x="${cut}" width="${W - cut}" height="${H}" fill="${t.panelAlt}"/>
+  </g>
+  <path d="${outline}" fill="none" stroke="${t.line}" stroke-width="2"/>
+  <line x1="${cut}" y1="${r + 8}" x2="${cut}" y2="${H - r - 8}" stroke="${t.inkSoft}" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 7"/>
+
+  <text x="60" y="48" font-family="${MONO}" font-size="12" letter-spacing="4" fill="${t.gold}">TIKET MASUK &#183; LAGA PERSAHABATAN</text>
+  <text x="60" y="94" font-family="${SANS}" font-size="36" font-weight="bold" font-style="italic" fill="${t.ink}">SONNY RILMAN <tspan fill="${t.red}">vs</tspan> PROJECT KAMU</text>
+${info}
+  <text x="60" y="204" font-family="${SANS}" font-size="15" fill="${t.inkSoft}">Klik tiket ini untuk ngobrol lewat LinkedIn &#8594;</text>
+
+  <text x="${(cut + W) / 2}" y="52" text-anchor="middle" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">MASUK 1 ORANG</text>
+  <text x="${(cut + W) / 2}" y="100" text-anchor="middle" font-family="${SANS}" font-size="36" font-weight="bold" font-style="italic" letter-spacing="2" fill="${t.red}">KONTAK</text>
+  <text x="${(cut + W) / 2}" y="128" text-anchor="middle" font-family="${MONO}" font-size="11" fill="${t.inkSoft}">linkedin.com/in/sonnyrilman</text>
+  ${bars.join("")}
+</svg>
+`;
+}
+
+/* -------------------------------------------------------------------- VAR --- */
+
+const HARI = ["Minggu", "Senin", "Selasa", "Rabu", "Kamis", "Jumat", "Sabtu"];
+
+function longestStreak(calendar) {
+  let best = 0;
+  let run = 0;
+  for (const day of calendar) {
+    run = day.count > 0 ? run + 1 : 0;
+    best = Math.max(best, run);
+  }
+  return best;
+}
+
+function renderVar({ calendar, oldest }, t) {
+  const W = 1200;
+  const H = 330;
+  const byDay = new Array(7).fill(0);
+  for (const day of calendar) byDay[new Date(`${day.date}T00:00:00Z`).getUTCDay()] += day.count;
+  const busiest = byDay.indexOf(Math.max(...byDay));
+  const total = calendar.reduce((sum, day) => sum + day.count, 0);
+
+  const byMonth = new Map();
+  for (const day of calendar) byMonth.set(day.date.slice(0, 7), (byMonth.get(day.date.slice(0, 7)) ?? 0) + day.count);
+  const [busiestMonth, monthCount] = [...byMonth.entries()].sort((a, b) => b[1] - a[1])[0];
+  const monthLabel = `${BULAN[Number(busiestMonth.slice(5, 7)) - 1]} ${busiestMonth.slice(0, 4)} · ${monthCount}`;
+
+  const facts = [
+    ["BULAN TERSIBUK", total > 0 ? monthLabel : "—"],
+    ["HARI PALING PRODUKTIF", total > 0 ? HARI[busiest] : "—"],
+    ["REKOR BERUNTUN", `${longestStreak(calendar)} hari`],
+    ["HARI AKTIF SETAHUN", `${calendar.filter((d) => d.count > 0).length} hari`],
+    ["KONTRIBUSI SETAHUN", String(total)],
+    ["REPO TERTUA", oldest ? `${oldest.name} (${oldest.createdAt.slice(0, 4)})` : "—"],
+  ];
+
+  const grid = facts
+    .map(([label, value], i) => {
+      const x = 60 + (i % 3) * 370;
+      const y = 112 + Math.floor(i / 3) * 76;
+      return `  <text x="${x}" y="${y}" font-family="${MONO}" font-size="11" letter-spacing="3" fill="#8FE3A6">${label}</text>
+  <text x="${x}" y="${y + 32}" font-family="${SANS}" font-size="${value.length > 22 ? 18 : 24}" font-weight="bold" fill="#F4F4F5">${escapeXml(value)}</text>`;
+    })
+    .join("\n");
+
+  const bracket = (x, y, dx, dy) => `<path d="M${x} ${y + dy * 22}V${y}H${x + dx * 22}" fill="none" stroke="#8FE3A6" stroke-width="3"/>`;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Tinjauan VAR: ${escapeXml(facts.map(([l, v]) => `${l.toLowerCase()} ${v}`).join(", "))}">
+  <defs>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#FFFFFF" fill-opacity="0.035"/></pattern>
+    <clipPath id="screen"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10"/></clipPath>
+  </defs>
+  <g clip-path="url(#screen)">
+    <rect width="${W}" height="${H}" fill="#0B1410"/>
+    <rect width="${W}" height="${H}" fill="url(#scan)"/>
+  </g>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${t.line}" stroke-width="1.5"/>
+  ${bracket(24, 24, 1, 1)}${bracket(W - 24, 24, -1, 1)}${bracket(24, H - 24, 1, -1)}${bracket(W - 24, H - 24, -1, -1)}
+
+  <circle cx="64" cy="54" r="7" fill="${t.red}"><animate attributeName="opacity" values="1;0.2;1" dur="1.2s" repeatCount="indefinite"/></circle>
+  <text x="80" y="60" font-family="${MONO}" font-size="14" font-weight="bold" letter-spacing="4" fill="#F4F4F5">TINJAUAN VAR</text>
+  <text x="${W - 60}" y="60" text-anchor="end" font-family="${MONO}" font-size="13" letter-spacing="2" fill="#8FE3A6">REPLAY &#183; 365 HARI</text>
+
+${grid}
+
+  <rect x="60" y="${H - 62}" width="${W - 120}" height="34" rx="4" fill="#1F9D55"/>
+  <text x="${W / 2}" y="${H - 39}" text-anchor="middle" font-family="${SANS}" font-size="15" font-weight="bold" letter-spacing="4" fill="#FFFFFF">KEPUTUSAN WASIT: GOL SAH &#10003; LANJUTKAN NGODING</text>
+</svg>
+`;
+}
+
 /* ---------------------------------------------------------- running text --- */
 
 // Teks berjalan memakai animasi SVG bawaan, yang tetap jalan walau gambar
@@ -777,6 +1130,12 @@ async function stampReadme() {
     );
   }
 
+  // Tautan kartu Pemain Terbaik Laga ikut berpindah ke repo yang terakhir
+  // dimainkan; penanda komentar di README menunjukkan tautan mana yang dimaksud.
+  if (data.recent[0]) {
+    after = after.replace(/<a href="[^"]*"><!-- motm -->/, `<a href="${data.recent[0].url}"><!-- motm -->`);
+  }
+
   if (after !== before) {
     await writeFile(path, after, "utf8");
     console.log("README.md: penanda versi diperbarui");
@@ -791,6 +1150,11 @@ for (const [theme, t] of Object.entries(THEMES)) {
   await emit(`profile-${theme}`, renderProfile(data, t));
   await emit(`scarf-${theme}`, renderScarf(t));
   await emit(`trophies-${theme}`, renderTrophies(data, t));
+  await emit(`heatmap-${theme}`, renderHeatmap(data, t));
+  await emit(`fixtures-${theme}`, renderFixtures(data, t));
+  await emit(`motm-${theme}`, renderMotm(data, t));
+  await emit(`ticket-${theme}`, renderTicket(t));
+  await emit(`var-${theme}`, renderVar(data, t));
 
   for (const section of SECTIONS) {
     await emit(`${section.file}-${theme}`, renderSection(section, t));

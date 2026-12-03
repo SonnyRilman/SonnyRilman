@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="Pemain terbaik laga: sigap-assets">
+  <defs>
+    <clipPath id="card"><rect x="1" y="1" width="1198" height="188" rx="10"/></clipPath>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFE38A"/>
+      <stop offset="0.5" stop-color="#E0AE2E"/>
+      <stop offset="1" stop-color="#A87A12"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="190" fill="#FFFFFF"/>
+    <rect width="210" height="190" fill="url(#gold)"/>
+    <polygon points="210,0 236,0 210,190" fill="#A87A12"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="188" rx="10" fill="none" stroke="#B88A00" stroke-opacity="0.6" stroke-width="2"/>
+
+  <path d="M0-30 8.8-12.1 28.5-9.3 14.3 4.6 17.6 24.3 0 15 -17.6 24.3-14.3 4.6-28.5-9.3-8.8-12.1Z" transform="translate(105 70)" fill="#FFFFFF" stroke="#7A5A0E" stroke-opacity="0.4" stroke-width="2"/>
+  <text x="105" y="134" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="2" fill="#2A1E04">PEMAIN</text>
+  <text x="105" y="154" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" letter-spacing="2" fill="#2A1E04">TERBAIK LAGA</text>
+
+  <text x="266" y="46" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#B88A00">LAGA TERAKHIR &#183; 06.11.2026</text>
+  <text x="266" y="86" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="32" font-weight="bold" font-style="italic" fill="#111318">sigap-assets</text>
+  <text x="266" y="118" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16.5" fill="#5B616B">Belum ada deskripsi — kodenya yang bicara.</text>
+  <text x="1164" y="166" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#DA291C">LIHAT REPO &#8594;</text>
+</svg>

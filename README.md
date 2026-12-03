@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=0196e51e" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=a2a53351" />
-  <img width="100%" alt="Siaran langsung: Sonny Rilman, nomor 7, fullstack developer" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=0196e51e" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f789129a" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=142fff86" />
+  <img width="100%" alt="Siaran langsung: Sonny Rilman, nomor 7, fullstack developer" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f789129a" />
 </picture>
 
 <p align="center">
@@ -12,6 +12,8 @@
   <a href="https://github.com/SonnyRilman?tab=repositories">
     <img alt="Repositories" src="https://img.shields.io/badge/Repositories-DA291C?style=for-the-badge&logo=github&logoColor=white&labelColor=DA291C" />
   </a>
+  &nbsp;
+  <img alt="Penonton" src="https://komarev.com/ghpvc/?username=SonnyRilman&label=PENONTON&color=DA291C&style=for-the-badge" />
 </p>
 
 <picture>
@@ -60,6 +62,12 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-light.svg?v=84c570f5" />
   <img width="100%" alt="03 — Hasil Pertandingan (project pilihan)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-03-dark.svg?v=e14c33de" />
 </picture>
+
+<a href="https://github.com/SonnyRilman/sigap-assets"><!-- motm --><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/motm-dark.svg?v=85f40ebc" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/motm-light.svg?v=697fa9d5" />
+  <img width="100%" alt="Pemain terbaik laga: repositori yang paling baru dimainkan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/motm-dark.svg?v=85f40ebc" />
+</picture></a>
 
 <a href="https://github.com/SonnyRilman/Fullstack-Technical-Test"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/card-01-dark.svg?v=c433d52d" />
@@ -118,9 +126,17 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
   <img width="100%" alt="Penguasaan bola: komposisi bahasa pada repositori publik" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/stats-dark.svg?v=c1306db1" />
 </picture>
 
-<p align="center">
-  <img width="100%" alt="Grafik kontribusi" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/output/snake.svg" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=661c471d" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=52ea96dc" />
+  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=661c471d" />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=b28d6575" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-light.svg?v=bfca955d" />
+  <img width="100%" alt="Jadwal dan hasil: repositori yang terakhir dimainkan, dan form lima minggu terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=b28d6575" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/scarf-dark.svg?v=49e7d19a" />
@@ -137,8 +153,26 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-light.svg?v=01063fab" />
-  <img width="100%" alt="Lemari trofi dari data GitHub: repositori, bahasa terbanyak, bintang, musim, dan pengikut" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
+  <img width="100%" alt="Lemari trofi dari data GitHub: repositori, bahasa terbanyak, ragam bahasa, musim, dan pengikut" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
 </picture>
+
+<details>
+  <summary><samp><b>&nbsp;Cek VAR</b></samp></summary>
+  <br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=4f82706c" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=9c8c8f5f" />
+  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=4f82706c" />
+</picture>
+
+</details>
+
+<a href="https://www.linkedin.com/in/sonnyrilman"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=d5378286" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-light.svg?v=85a71387" />
+  <img width="100%" alt="Tiket masuk: klik untuk menghubungi Sonny Rilman lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=d5378286" />
+</picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=0d548907" />

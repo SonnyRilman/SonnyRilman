@@ -131,7 +131,9 @@
     <rect x="124" y="32" width="78" height="40" fill="#FFFFFF"/>
     <text x="163" y="58" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="2" fill="#111318">SNY</text>
     <rect x="202" y="32" width="92" height="40" fill="#B88A00"/>
-    <text x="248" y="59" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111">35 - 0</text>
+    <text x="248" y="59" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111">34 - 0<animate attributeName="opacity" values="1;0" keyTimes="0;0.5" dur="9s" calcMode="discrete" repeatCount="indefinite"/></text>
+    <text x="248" y="59" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" font-weight="bold" fill="#111111" opacity="0">35 - 0<animate attributeName="opacity" values="0;1" keyTimes="0;0.5" dur="9s" calcMode="discrete" repeatCount="indefinite"/></text>
+    <rect x="202" y="32" width="92" height="40" fill="#FFFFFF" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.5;0.51;0.58;1" dur="9s" repeatCount="indefinite"/></rect>
     <rect x="294" y="32" width="78" height="40" fill="#FFFFFF"/>
     <text x="333" y="58" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" letter-spacing="2" fill="#111318">BUG</text>
     <rect x="372" y="32" width="80" height="40" fill="#F3F4F6"/>
@@ -143,6 +145,16 @@
   <g filter="url(#shadow)">
     <rect x="932" y="32" width="228" height="40" rx="20" fill="#FFFFFF" fill-opacity="0.92"/>
     <text x="1046" y="57" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" letter-spacing="1" fill="#111318">github.com/SonnyRilman</text>
+  </g>
+
+  <g opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.53;0.7;0.74;1" dur="9s" repeatCount="indefinite"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="-120 0;-120 0;0 0;0 0;120 0;120 0" keyTimes="0;0.5;0.53;0.7;0.74;1" dur="9s" repeatCount="indefinite"/>
+      <polygon points="300,196 920,196 900,290 280,290" fill="#DA291C" filter="url(#shadow)"/>
+      <polygon points="300,196 920,196 916,206 298,206" fill="#B88A00"/>
+      <text x="600" y="266" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="64" font-weight="bold" font-style="italic" letter-spacing="6" fill="#FFFFFF">GOOOL!</text>
+    </g>
   </g>
 
   <g filter="url(#shadow)">

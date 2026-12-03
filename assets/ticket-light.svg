@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="Tiket masuk: klik untuk menghubungi Sonny Rilman lewat LinkedIn">
+  <defs><clipPath id="ticket"><path d="M16 1H884A16 16 0 0 0 916 1H1184A15 15 0 0 1 1199 16V214A15 15 0 0 1 1184 229H916A16 16 0 0 0 884 229H16A15 15 0 0 1 1 214V16A15 15 0 0 1 16 1Z"/></clipPath></defs>
+  <g clip-path="url(#ticket)">
+    <rect width="1200" height="230" fill="#FFFFFF"/>
+    <rect width="18" height="230" fill="#DA291C"/>
+    <rect x="900" width="300" height="230" fill="#F3F4F6"/>
+  </g>
+  <path d="M16 1H884A16 16 0 0 0 916 1H1184A15 15 0 0 1 1199 16V214A15 15 0 0 1 1184 229H916A16 16 0 0 0 884 229H16A15 15 0 0 1 1 214V16A15 15 0 0 1 16 1Z" fill="none" stroke="#DCDFE4" stroke-width="2"/>
+  <line x1="900" y1="24" x2="900" y2="206" stroke="#5B616B" stroke-opacity="0.6" stroke-width="2" stroke-dasharray="6 7"/>
+
+  <text x="60" y="48" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="4" fill="#B88A00">TIKET MASUK &#183; LAGA PERSAHABATAN</text>
+  <text x="60" y="94" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" font-style="italic" fill="#111318">SONNY RILMAN <tspan fill="#DA291C">vs</tspan> PROJECT KAMU</text>
+  <text x="60" y="136" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">TRIBUN</text>
+  <text x="60" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#111318">TIMUR</text>
+  <text x="224" y="136" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">BLOK</text>
+  <text x="224" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#111318">FULLSTACK</text>
+  <text x="388" y="136" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">BARIS</text>
+  <text x="388" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#111318">07</text>
+  <text x="552" y="136" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">KURSI</text>
+  <text x="552" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#111318">07</text>
+  <text x="716" y="136" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">KICK-OFF</text>
+  <text x="716" y="162" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" fill="#111318">KAPAN SAJA</text>
+  <text x="60" y="204" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="15" fill="#5B616B">Klik tiket ini untuk ngobrol lewat LinkedIn &#8594;</text>
+
+  <text x="1050" y="52" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#5B616B">MASUK 1 ORANG</text>
+  <text x="1050" y="100" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="36" font-weight="bold" font-style="italic" letter-spacing="2" fill="#DA291C">KONTAK</text>
+  <text x="1050" y="128" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" fill="#5B616B">linkedin.com/in/sonnyrilman</text>
+  <rect x="940" y="150" width="1" height="44" fill="#111318"/><rect x="952" y="150" width="4" height="44" fill="#111318"/><rect x="968" y="150" width="3" height="44" fill="#111318"/><rect x="985" y="150" width="4" height="44" fill="#111318"/><rect x="1000" y="150" width="4" height="44" fill="#111318"/><rect x="1006" y="150" width="2" height="44" fill="#111318"/><rect x="1010" y="150" width="4" height="44" fill="#111318"/><rect x="1016" y="150" width="3" height="44" fill="#111318"/><rect x="1021" y="150" width="1" height="44" fill="#111318"/><rect x="1024" y="150" width="4" height="44" fill="#111318"/><rect x="1030" y="150" width="3" height="44" fill="#111318"/><rect x="1035" y="150" width="3" height="44" fill="#111318"/><rect x="1040" y="150" width="2" height="44" fill="#111318"/><rect x="1052" y="150" width="2" height="44" fill="#111318"/><rect x="1056" y="150" width="4" height="44" fill="#111318"/><rect x="1062" y="150" width="3" height="44" fill="#111318"/><rect x="1067" y="150" width="1" height="44" fill="#111318"/><rect x="1070" y="150" width="3" height="44" fill="#111318"/><rect x="1075" y="150" width="1" height="44" fill="#111318"/><rect x="1078" y="150" width="3" height="44" fill="#111318"/><rect x="1083" y="150" width="1" height="44" fill="#111318"/><rect x="1092" y="150" width="1" height="44" fill="#111318"/><rect x="1099" y="150" width="2" height="44" fill="#111318"/><rect x="1103" y="150" width="3" height="44" fill="#111318"/><rect x="1108" y="150" width="2" height="44" fill="#111318"/><rect x="1112" y="150" width="1" height="44" fill="#111318"/><rect x="1122" y="150" width="4" height="44" fill="#111318"/><rect x="1128" y="150" width="3" height="44" fill="#111318"/><rect x="1133" y="150" width="4" height="44" fill="#111318"/><rect x="1139" y="150" width="4" height="44" fill="#111318"/><rect x="1151" y="150" width="1" height="44" fill="#111318"/><rect x="1154" y="150" width="4" height="44" fill="#111318"/>
+</svg>
