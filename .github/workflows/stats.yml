@@ -31,8 +31,8 @@ jobs:
             echo "Tidak ada perubahan, tidak ada yang di-commit."
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "SonnyRilman"
+          git config user.email "136499305+SonnyRilman@users.noreply.github.com"
           git add assets/ README.md
           git commit -m "Refresh generated profile art"
           git push
