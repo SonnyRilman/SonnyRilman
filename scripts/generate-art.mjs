@@ -237,6 +237,48 @@ function goalBanner(W, cycle, t) {
   </g>`;
 }
 
+// Bendera suporter merah bernomor 7 di tribun bawah. Sengaja bukan belang
+// mendatar merah-putih-hitam: susunan itu persis bendera negara. Tiap bendera berkibar
+// dengan tempo sedikit berbeda supaya tribunnya tidak bergerak serempak.
+function flags() {
+  const spots = [96, 238, 402, 548, 676, 812, 958, 1110];
+  return spots
+    .map((x, i) => {
+      const y = 262 + (i % 3) * 7;
+      const dur = (1.6 + (i % 4) * 0.25).toFixed(2);
+      return `<g transform="translate(${x} ${y})">
+      <rect x="-1" y="0" width="2" height="44" fill="#1A1A1A"/>
+      <g>
+        <rect x="1" y="1" width="34" height="23" fill="#DA291C"/>
+        <rect x="1" y="1" width="6" height="23" fill="#111111"/>
+        <text x="21" y="20" text-anchor="middle" font-family="${SANS}" font-size="18" font-weight="bold" font-style="italic" fill="#FFFFFF">${SHIRT}</text>
+        <animateTransform attributeName="transform" type="skewY" values="0;-9;0;7;0" dur="${dur}s" repeatCount="indefinite"/>
+      </g>
+    </g>`;
+    })
+    .join("\n    ");
+}
+
+// Flare merah: cahaya yang berdenyut, ditambah asap tipis yang naik lalu
+// memudar. Ditaruh di luar area strip nama supaya tidak menutupi teks.
+function flares() {
+  return [
+    { x: 1000, delay: 0 },
+    { x: 1150, delay: 1.1 },
+  ]
+    .map(({ x, delay }) => `<g>
+      <circle cx="${x}" cy="300" r="34" fill="url(#flare)">
+        <animate attributeName="r" values="30;40;28;36;30" dur="0.9s" begin="${delay}s" repeatCount="indefinite"/>
+      </circle>
+      <ellipse cx="${x}" cy="270" rx="40" ry="26" fill="#B9B2B0" opacity="0">
+        <animate attributeName="cy" values="290;200" dur="3.2s" begin="${delay}s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.28;0" dur="3.2s" begin="${delay}s" repeatCount="indefinite"/>
+        <animate attributeName="rx" values="24;70" dur="3.2s" begin="${delay}s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>`)
+    .join("\n    ");
+}
+
 function renderHero({ repoCount, avatar, lastPush }, t) {
   const W = 1200;
   const H = 500;
@@ -296,6 +338,11 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
       <stop offset="0.55" stop-color="#000000" stop-opacity="0"/>
       <stop offset="1" stop-color="#000000" stop-opacity="${Number(t.shadeOpacity) * 0.9}"/>
     </radialGradient>
+    <radialGradient id="flare">
+      <stop offset="0" stop-color="#FFE2B0" stop-opacity="0.95"/>
+      <stop offset="0.25" stop-color="#FF4A2A" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#DA291C" stop-opacity="0"/>
+    </radialGradient>
     <pattern id="seats" x="0" y="196" width="${SEAT}" height="${SEAT}" patternUnits="userSpaceOnUse">
       <rect width="6" height="6" rx="1" fill="#000000" fill-opacity="0.3"/>
     </pattern>
@@ -306,8 +353,8 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
 
   <g clip-path="url(#frame)">
     <rect width="${W}" height="${H}" fill="url(#sky)"/>
-    ${floodlight(560, t)}
-    ${floodlight(824, t)}
+    ${floodlight(584, t)}
+    ${floodlight(840, t)}
 
     <rect x="0" y="176" width="${W}" height="12" fill="#0A0A0A"/>
     <rect x="0" y="188" width="${W}" height="142" fill="url(#stand)"/>
@@ -320,6 +367,8 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
     <g stroke="#000000" stroke-opacity="0.25" stroke-width="1">
       ${[296, 312].map((ly) => `<line x1="0" y1="${ly}" x2="${W}" y2="${ly}"/>`).join("")}
     </g>
+    ${flares()}
+    ${flags()}
 
     <rect x="0" y="330" width="${W}" height="14" fill="#050505"/>
     ${led}
@@ -345,9 +394,10 @@ function renderHero({ repoCount, avatar, lastPush }, t) {
     <rect x="202" y="32" width="92" height="40" fill="#FFFFFF" opacity="0"><animate attributeName="opacity" values="0;0;0.9;0;0" keyTimes="0;0.5;0.51;0.58;1" dur="${GOAL_CYCLE}s" repeatCount="indefinite"/></rect>
     <rect x="294" y="32" width="78" height="40" fill="${t.panel}"/>
     <text x="333" y="58" text-anchor="middle" font-family="${SANS}" font-size="17" font-weight="bold" letter-spacing="2" fill="${t.ink}">BUG</text>
-    <rect x="372" y="32" width="80" height="40" fill="${t.panelAlt}"/>
-    <text x="412" y="58" text-anchor="middle" font-family="${MONO}" font-size="15" fill="${t.inkSoft}">89:59</text>
-    <rect x="40" y="72" width="412" height="24" fill="${t.panel}" fill-opacity="0.9"/>
+    <rect x="372" y="32" width="124" height="40" fill="${t.panelAlt}"/>
+    <text x="434" y="50" text-anchor="middle" font-family="${MONO}" font-size="16" font-weight="bold" fill="${t.ink}">90<tspan fill="${t.red}">+4'<animate attributeName="opacity" values="1;0.25;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+    <text x="434" y="65" text-anchor="middle" font-family="${MONO}" font-size="9" letter-spacing="2" fill="${t.gold}">FERGIE TIME</text>
+    <rect x="40" y="72" width="456" height="24" fill="${t.panel}" fill-opacity="0.9"/>
     <text x="54" y="88" font-family="${MONO}" font-size="11" letter-spacing="2" fill="${t.inkSoft}">LAGA TERAKHIR &#183; ${formatDate(lastPush)}</text>
   </g>
 
@@ -573,10 +623,10 @@ ${rows}
 
 // Jersey dilihat dari belakang, tergantung di hanger. Digambar di kotak 300×300
 // lalu digeser ke tempatnya; warnanya mengikuti kit tema yang sedang aktif.
-function jersey(x, y, t) {
+function jersey(x, y, scale, t) {
   const body =
     "M98 24C122 40 178 40 202 24L262 48 298 118 250 140 236 112 236 292 64 292 64 112 50 140 2 118 38 48Z";
-  return `<g transform="translate(${x} ${y})">
+  return `<g transform="translate(${x} ${y}) scale(${scale})">
     <path d="M98 24 150 0 202 24" fill="none" stroke="#8A9099" stroke-width="3" stroke-linejoin="round"/>
     <path d="M150 0V-12a8 8 0 1 1 8-8" fill="none" stroke="#8A9099" stroke-width="3" stroke-linecap="round"/>
     <path d="${body}" fill="${t.kitBody}" stroke="${t.kitEdge}" stroke-width="2" stroke-linejoin="round"/>
@@ -589,9 +639,26 @@ function jersey(x, y, t) {
   </g>`;
 }
 
+// Celana dan kaus kaki di bawah jersey: merah-putih-hitam lengkap adalah
+// kombinasi yang membuat kit kandangnya langsung dikenali.
+function shortsAndSocks(cx, y, t) {
+  const sock = (x) => `<g transform="translate(${x} ${y + 74})">
+      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="${t.kitSocks}" stroke="${t.kitEdge}" stroke-width="1.5"/>
+      <rect x="0" y="6" width="30" height="4" fill="${t.red}"/>
+      <rect x="0" y="12" width="30" height="3" fill="${t.kitSocks === "#111111" ? "#FFFFFF" : "#111111"}" opacity="0.8"/>
+    </g>`;
+  return `<g>
+    <path d="M${cx - 78} ${y}H${cx + 78}L${cx + 86} ${y + 62}H${cx + 10}L${cx} ${y + 40}L${cx - 10} ${y + 62}H${cx - 86}Z" fill="${t.kitShorts}" stroke="${t.kitEdge}" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M${cx - 78} ${y}H${cx + 78}" stroke="${t.red}" stroke-width="5"/>
+    <path d="M${cx + 80} ${y + 14}L${cx + 85} ${y + 56}M${cx - 80} ${y + 14}L${cx - 85} ${y + 56}" stroke="${t.red}" stroke-width="4"/>
+    ${sock(cx - 70)}
+    <g transform="translate(${cx * 2} 0) scale(-1 1)">${sock(cx - 70)}</g>
+  </g>`;
+}
+
 function renderProfile({ languages, debut }, t) {
   const W = 1200;
-  const H = 400;
+  const H = 470;
   const facts = [
     ["NAMA", PROFILE.name],
     ["POSISI", PROFILE.position],
@@ -604,7 +671,7 @@ function renderProfile({ languages, debut }, t) {
   const grid = facts
     .map(([label, value], i) => {
       const x = 470 + (i % 2) * 350;
-      const y = 62 + Math.floor(i / 2) * 68;
+      const y = 120 + Math.floor(i / 2) * 72;
       return `  <text x="${x}" y="${y}" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">${label}</text>
   <text x="${x}" y="${y + 30}" font-family="${SANS}" font-size="22" font-weight="bold" fill="${t.ink}">${escapeXml(value)}</text>`;
     })
@@ -612,7 +679,7 @@ function renderProfile({ languages, debut }, t) {
 
   const quote = wrapText(`“${PROFILE.quote}”`, 62)
     .slice(0, 2)
-    .map((line, i) => `  <text x="498" y="${296 + i * 28}" font-family="${SANS}" font-size="19" font-style="italic" fill="${t.ink}">${escapeXml(line)}</text>`)
+    .map((line, i) => `  <text x="498" y="${368 + i * 28}" font-family="${SANS}" font-size="19" font-style="italic" fill="${t.ink}">${escapeXml(line)}</text>`)
     .join("\n");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Profil pemain: ${escapeXml(PROFILE.name)}, nomor ${SHIRT}, ${escapeXml(PROFILE.position)}. ${escapeXml(PROFILE.quote)}">
@@ -637,14 +704,68 @@ function renderProfile({ languages, debut }, t) {
   <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${t.line}" stroke-width="1.5"/>
 
   <text x="36" y="44" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.gold}">${t.kitName}</text>
-  ${jersey(60, 76, t)}
+  ${jersey(104, 70, 0.7, t)}
+  ${shortsAndSocks(209, 290, t)}
+
+  <g transform="translate(1080 60) rotate(-8)">
+    <rect x="-82" y="-28" width="164" height="56" rx="6" fill="none" stroke="${t.gold}" stroke-width="3"/>
+    <rect x="-76" y="-22" width="152" height="44" rx="4" fill="none" stroke="${t.gold}" stroke-width="1"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="${MONO}" font-size="9" letter-spacing="3" fill="${t.gold}">LULUSAN AKADEMI</text>
+    <text x="0" y="16" text-anchor="middle" font-family="${SANS}" font-size="19" font-weight="bold" font-style="italic" letter-spacing="1" fill="${t.gold}">CLASS OF '${String(debut).slice(2)}</text>
+  </g>
 
 ${grid}
 
-  <rect x="470" y="262" width="694" height="104" rx="6" fill="${t.panelAlt}"/>
-  <rect x="470" y="262" width="6" height="104" fill="${t.red}"/>
+  <rect x="470" y="334" width="694" height="104" rx="6" fill="${t.panelAlt}"/>
+  <rect x="470" y="334" width="6" height="104" fill="${t.red}"/>
 ${quote}
-  <text x="498" y="352" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">— KOMENTATOR SIARAN</text>
+  <text x="498" y="424" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">— KOMENTATOR SIARAN</text>
+</svg>
+`;
+}
+
+/* ------------------------------------------------------------ papan jalan --- */
+
+// Papan nama jalan gaya Inggris di dinding bata merah: huruf hitam di pelat
+// putih, kode pos distrik berwarna merah. M16 adalah distrik tempat stadion.
+function renderStreet(t) {
+  const W = 1200;
+  const H = 150;
+  const sign = { w: 620, h: 96 };
+  const sx = (W - sign.w) / 2;
+  const sy = (H - sign.h) / 2;
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Papan nama jalan: Sonny Rilman Way, M16">
+  <defs>
+    <pattern id="bricks" width="64" height="26" patternUnits="userSpaceOnUse">
+      <rect width="64" height="26" fill="#5A1E14"/>
+      <rect x="1" y="1" width="62" height="11" fill="#8E3424"/>
+      <rect x="-31" y="14" width="62" height="11" fill="#7C2C1E"/>
+      <rect x="33" y="14" width="62" height="11" fill="#9A3B29"/>
+    </pattern>
+    <radialGradient id="lamp" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#FFD9A0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
+    </radialGradient>
+    <clipPath id="wall"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10"/></clipPath>
+    ${shadowDef(t)}
+  </defs>
+  <g clip-path="url(#wall)">
+    <rect width="${W}" height="${H}" fill="url(#bricks)"/>
+    <rect width="${W}" height="${H}" fill="url(#lamp)"/>
+  </g>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${t.line}" stroke-width="1.5"/>
+
+  <g filter="url(#shadow)">
+    <rect x="${sx}" y="${sy}" width="${sign.w}" height="${sign.h}" rx="8" fill="#FFFFFF"/>
+  </g>
+  <rect x="${sx + 6}" y="${sy + 6}" width="${sign.w - 12}" height="${sign.h - 12}" rx="5" fill="none" stroke="#111111" stroke-width="4"/>
+  <circle cx="${sx + 18}" cy="${sy + 18}" r="2.5" fill="#9AA0A6"/>
+  <circle cx="${sx + sign.w - 18}" cy="${sy + 18}" r="2.5" fill="#9AA0A6"/>
+  <circle cx="${sx + 18}" cy="${sy + sign.h - 18}" r="2.5" fill="#9AA0A6"/>
+  <circle cx="${sx + sign.w - 18}" cy="${sy + sign.h - 18}" r="2.5" fill="#9AA0A6"/>
+  <text x="${sx + 44}" y="${sy + 62}" font-family="${SANS}" font-size="40" font-weight="bold" letter-spacing="1" fill="#111111">SONNY RILMAN WAY</text>
+  <text x="${sx + sign.w - 40}" y="${sy + 62}" text-anchor="end" font-family="${SANS}" font-size="40" font-weight="bold" fill="#DA291C">M16</text>
 </svg>
 `;
 }
@@ -690,7 +811,7 @@ function renderScarf(t) {
 // yang ditulis tangan, jadi angkanya selalu jujur dan ikut berubah sendiri.
 function renderTrophies({ repoCount, languages, languageCount, followers, debut }, t) {
   const W = 1200;
-  const H = 330;
+  const H = 346;
   const seasons = new Date().getUTCFullYear() - debut + 1;
   const trophies = [
     { value: String(repoCount), label: "PENAMPILAN", note: "repositori publik" },
@@ -703,17 +824,17 @@ function renderTrophies({ repoCount, languages, languageCount, followers, debut 
   const cups = trophies
     .map((trophy, i) => {
       const cx = 120 + i * 240;
-      return `  <ellipse cx="${cx}" cy="150" rx="90" ry="70" fill="url(#spot)"/>
-  <g transform="translate(${cx - 40} 96)">
+      return `  <ellipse cx="${cx}" cy="166" rx="90" ry="70" fill="url(#spot)"/>
+  <g transform="translate(${cx - 40} 112)">
     <path d="M10 8C-6 8-6 34 14 38M70 8C86 8 86 34 66 38" fill="none" stroke="url(#gold)" stroke-width="5"/>
     <path d="M10 0H70V20C70 48 54 62 40 62 26 62 10 48 10 20Z" fill="url(#gold)"/>
     <rect x="36" y="62" width="8" height="16" fill="url(#gold)"/>
     <rect x="24" y="78" width="32" height="8" rx="2" fill="url(#gold)"/>
     <rect x="16" y="86" width="48" height="14" rx="2" fill="#222222"/>
   </g>
-  <text x="${cx}" y="246" text-anchor="middle" font-family="${SANS}" font-size="28" font-weight="bold" font-style="italic" fill="${t.ink}">${escapeXml(trophy.value)}</text>
-  <text x="${cx}" y="272" text-anchor="middle" font-family="${MONO}" font-size="12" letter-spacing="3" fill="${t.gold}">${trophy.label}</text>
-  <text x="${cx}" y="294" text-anchor="middle" font-family="${SANS}" font-size="13" fill="${t.inkSoft}">${escapeXml(trophy.note)}</text>`;
+  <text x="${cx}" y="262" text-anchor="middle" font-family="${SANS}" font-size="28" font-weight="bold" font-style="italic" fill="${t.ink}">${escapeXml(trophy.value)}</text>
+  <text x="${cx}" y="288" text-anchor="middle" font-family="${MONO}" font-size="12" letter-spacing="3" fill="${t.gold}">${trophy.label}</text>
+  <text x="${cx}" y="310" text-anchor="middle" font-family="${SANS}" font-size="13" fill="${t.inkSoft}">${escapeXml(trophy.note)}</text>`;
     })
     .join("\n");
 
@@ -735,8 +856,10 @@ function renderTrophies({ repoCount, languages, languageCount, followers, debut 
   <text x="${W - 36}" y="52" text-anchor="end" font-family="${MONO}" font-size="13" letter-spacing="1.5" fill="${t.inkSoft}">diperbarui otomatis</text>
   <rect x="36" y="66" width="${W - 72}" height="3" fill="${t.red}"/>
 
+  <path d="M260 104V92H540M660 92H940V104" fill="none" stroke="${t.gold}" stroke-width="2"/>
+  <text x="600" y="97" text-anchor="middle" font-family="${SANS}" font-size="15" font-weight="bold" font-style="italic" letter-spacing="6" fill="${t.gold}">TREBLE</text>
 ${cups}
-  <rect x="36" y="196" width="${W - 72}" height="10" rx="2" fill="${t.panelAlt}" stroke="${t.line}"/>
+  <rect x="36" y="212" width="${W - 72}" height="10" rx="2" fill="${t.panelAlt}" stroke="${t.line}"/>
 </svg>
 `;
 }
@@ -928,15 +1051,15 @@ function renderTicket(t) {
   }
 
   const seats = [
-    ["TRIBUN", "TIMUR"],
-    ["BLOK", "FULLSTACK"],
+    ["TRIBUN", "STRETFORD END"],
+    ["BLOK", "RED ARMY"],
     ["BARIS", "07"],
     ["KURSI", "07"],
     ["KICK-OFF", "KAPAN SAJA"],
   ];
   const info = seats
     .map(([label, value], i) => {
-      const x = 60 + i * 164;
+      const x = [60, 260, 410, 520, 630][i];
       return `  <text x="${x}" y="136" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">${label}</text>
   <text x="${x}" y="162" font-family="${SANS}" font-size="19" font-weight="bold" fill="${t.ink}">${value}</text>`;
     })
@@ -1149,6 +1272,7 @@ for (const [theme, t] of Object.entries(THEMES)) {
   await emit(`ticker-${theme}`, renderTicker(t));
   await emit(`profile-${theme}`, renderProfile(data, t));
   await emit(`scarf-${theme}`, renderScarf(t));
+  await emit(`street-${theme}`, renderStreet(t));
   await emit(`trophies-${theme}`, renderTrophies(data, t));
   await emit(`heatmap-${theme}`, renderHeatmap(data, t));
   await emit(`fixtures-${theme}`, renderFixtures(data, t));

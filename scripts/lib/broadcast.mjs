@@ -38,6 +38,8 @@ export const THEMES = {
     kitTrim: "#FFFFFF",
     kitInk: "#FFFFFF",
     kitEdge: "#7A140E",
+    kitShorts: "#FFFFFF",
+    kitSocks: "#111111",
   },
   light: {
     panel: "#FFFFFF",
@@ -68,6 +70,8 @@ export const THEMES = {
     kitTrim: "#DA291C",
     kitInk: "#DA291C",
     kitEdge: "#C9CDD3",
+    kitShorts: "#111111",
+    kitSocks: "#FAFAFA",
   },
 };
 

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Papan nama jalan: Sonny Rilman Way, M16">
+  <defs>
+    <pattern id="bricks" width="64" height="26" patternUnits="userSpaceOnUse">
+      <rect width="64" height="26" fill="#5A1E14"/>
+      <rect x="1" y="1" width="62" height="11" fill="#8E3424"/>
+      <rect x="-31" y="14" width="62" height="11" fill="#7C2C1E"/>
+      <rect x="33" y="14" width="62" height="11" fill="#9A3B29"/>
+    </pattern>
+    <radialGradient id="lamp" cx="0.5" cy="0.4" r="0.7">
+      <stop offset="0" stop-color="#FFD9A0" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.45"/>
+    </radialGradient>
+    <clipPath id="wall"><rect x="1" y="1" width="1198" height="148" rx="10"/></clipPath>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="8" flood-color="#1B2330" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+  <g clip-path="url(#wall)">
+    <rect width="1200" height="150" fill="url(#bricks)"/>
+    <rect width="1200" height="150" fill="url(#lamp)"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="148" rx="10" fill="none" stroke="#DCDFE4" stroke-width="1.5"/>
+
+  <g filter="url(#shadow)">
+    <rect x="290" y="27" width="620" height="96" rx="8" fill="#FFFFFF"/>
+  </g>
+  <rect x="296" y="33" width="608" height="84" rx="5" fill="none" stroke="#111111" stroke-width="4"/>
+  <circle cx="308" cy="45" r="2.5" fill="#9AA0A6"/>
+  <circle cx="892" cy="45" r="2.5" fill="#9AA0A6"/>
+  <circle cx="308" cy="105" r="2.5" fill="#9AA0A6"/>
+  <circle cx="892" cy="105" r="2.5" fill="#9AA0A6"/>
+  <text x="334" y="89" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" letter-spacing="1" fill="#111111">SONNY RILMAN WAY</text>
+  <text x="870" y="89" text-anchor="end" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" fill="#DA291C">M16</text>
+</svg>

@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f789129a" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=142fff86" />
-  <img width="100%" alt="Siaran langsung: Sonny Rilman, nomor 7, fullstack developer" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f789129a" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f806ad89" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-light.svg?v=5cab0325" />
+  <img width="100%" alt="Siaran langsung: Sonny Rilman, nomor 7, fullstack developer" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/hero-dark.svg?v=f806ad89" />
 </picture>
 
 <p align="center">
@@ -17,15 +17,21 @@
 </p>
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/street-dark.svg?v=bad19221" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/street-light.svg?v=34d0debb" />
+  <img width="100%" alt="Papan nama jalan: Sonny Rilman Way, M16" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/street-dark.svg?v=bad19221" />
+</picture>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=badc4ff0" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-light.svg?v=a3618a8a" />
   <img width="100%" alt="01 — Profil Pemain (tentang)" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/sec-01-dark.svg?v=badc4ff0" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=653fc4de" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-light.svg?v=8df45a84" />
-  <img width="100%" alt="Profil pemain: Sonny Rilman, nomor 7, fullstack developer asal Indonesia" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=653fc4de" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=8b42e023" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-light.svg?v=cb7ce929" />
+  <img width="100%" alt="Profil pemain: Sonny Rilman, nomor 7, fullstack developer asal Indonesia" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=8b42e023" />
 </picture>
 
 Halo, saya Sonny — fullstack developer yang main di dua sisi lapangan: backend Laravel dan FastAPI, frontend React.
@@ -151,9 +157,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-light.svg?v=01063fab" />
-  <img width="100%" alt="Lemari trofi dari data GitHub: repositori, bahasa terbanyak, ragam bahasa, musim, dan pengikut" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=b244cd40" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=ec9fdda5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-light.svg?v=69d43b57" />
+  <img width="100%" alt="Lemari trofi dari data GitHub: repositori, bahasa terbanyak, ragam bahasa, musim, dan pengikut" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/trophies-dark.svg?v=ec9fdda5" />
 </picture>
 
 <details>
@@ -169,9 +175,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </details>
 
 <a href="https://www.linkedin.com/in/sonnyrilman"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=d5378286" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-light.svg?v=85a71387" />
-  <img width="100%" alt="Tiket masuk: klik untuk menghubungi Sonny Rilman lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=d5378286" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=4f8470bc" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-light.svg?v=05aa2f48" />
+  <img width="100%" alt="Tiket masuk: klik untuk menghubungi Sonny Rilman lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticket-dark.svg?v=4f8470bc" />
 </picture></a>
 
 <picture>

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Profil pemain: Sonny Rilman, nomor 7, Fullstack Developer. Dan Rilman menuntaskannya dengan deploy di menit-menit akhir — seisi stadion berdiri!">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Profil pemain: Sonny Rilman, nomor 7, Fullstack Developer. Dan Rilman menuntaskannya dengan deploy di menit-menit akhir — seisi stadion berdiri!">
   <defs>
-    <clipPath id="card"><rect x="1" y="1" width="1198" height="398" rx="10"/></clipPath>
+    <clipPath id="card"><rect x="1" y="1" width="1198" height="468" rx="10"/></clipPath>
     <radialGradient id="spot" cx="0.5" cy="0.35" r="0.6">
       <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.12"/>
       <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
@@ -13,14 +13,14 @@
   </defs>
 
   <g clip-path="url(#card)">
-    <rect width="1200" height="400" fill="#14161C"/>
-    <rect width="420" height="400" fill="#1C1F27"/>
-    <rect width="420" height="400" fill="url(#spot)"/>
+    <rect width="1200" height="470" fill="#14161C"/>
+    <rect width="420" height="470" fill="#1C1F27"/>
+    <rect width="420" height="470" fill="url(#spot)"/>
   </g>
-  <rect x="1" y="1" width="1198" height="398" rx="10" fill="none" stroke="#2B303A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="468" rx="10" fill="none" stroke="#2B303A" stroke-width="1.5"/>
 
   <text x="36" y="44" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#FBE122">KIT KANDANG</text>
-  <g transform="translate(60 76)">
+  <g transform="translate(104 70) scale(0.7)">
     <path d="M98 24 150 0 202 24" fill="none" stroke="#8A9099" stroke-width="3" stroke-linejoin="round"/>
     <path d="M150 0V-12a8 8 0 1 1 8-8" fill="none" stroke="#8A9099" stroke-width="3" stroke-linecap="round"/>
     <path d="M98 24C122 40 178 40 202 24L262 48 298 118 250 140 236 112 236 292 64 292 64 112 50 140 2 118 38 48Z" fill="#DA291C" stroke="#7A140E" stroke-width="2" stroke-linejoin="round"/>
@@ -31,23 +31,45 @@
     <text x="150" y="96" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" letter-spacing="4" fill="#FFFFFF">RILMAN</text>
     <text x="150" y="252" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="150" font-weight="bold" fill="#FFFFFF" stroke="#111111" stroke-opacity="0.35" stroke-width="3" paint-order="stroke">7</text>
   </g>
+  <g>
+    <path d="M131 290H287L295 352H219L209 330L199 352H123Z" fill="#FFFFFF" stroke="#7A140E" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M131 290H287" stroke="#DA291C" stroke-width="5"/>
+    <path d="M289 304L294 346M129 304L124 346" stroke="#DA291C" stroke-width="4"/>
+    <g transform="translate(139 364)">
+      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="#111111" stroke="#7A140E" stroke-width="1.5"/>
+      <rect x="0" y="6" width="30" height="4" fill="#DA291C"/>
+      <rect x="0" y="12" width="30" height="3" fill="#FFFFFF" opacity="0.8"/>
+    </g>
+    <g transform="translate(418 0) scale(-1 1)"><g transform="translate(139 364)">
+      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="#111111" stroke="#7A140E" stroke-width="1.5"/>
+      <rect x="0" y="6" width="30" height="4" fill="#DA291C"/>
+      <rect x="0" y="12" width="30" height="3" fill="#FFFFFF" opacity="0.8"/>
+    </g></g>
+  </g>
 
-  <text x="470" y="62" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">NAMA</text>
-  <text x="470" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Sonny Rilman</text>
-  <text x="820" y="62" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">POSISI</text>
-  <text x="820" y="92" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Fullstack Developer</text>
-  <text x="470" y="130" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">NOMOR PUNGGUNG</text>
-  <text x="470" y="160" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">7</text>
-  <text x="820" y="130" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">ASAL</text>
-  <text x="820" y="160" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Indonesia</text>
-  <text x="470" y="198" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">DEBUT</text>
-  <text x="470" y="228" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">2023</text>
-  <text x="820" y="198" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">KAKI TERKUAT</text>
-  <text x="820" y="228" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">PHP</text>
+  <g transform="translate(1080 60) rotate(-8)">
+    <rect x="-82" y="-28" width="164" height="56" rx="6" fill="none" stroke="#FBE122" stroke-width="3"/>
+    <rect x="-76" y="-22" width="152" height="44" rx="4" fill="none" stroke="#FBE122" stroke-width="1"/>
+    <text x="0" y="-4" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="9" letter-spacing="3" fill="#FBE122">LULUSAN AKADEMI</text>
+    <text x="0" y="16" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-weight="bold" font-style="italic" letter-spacing="1" fill="#FBE122">CLASS OF '23</text>
+  </g>
 
-  <rect x="470" y="262" width="694" height="104" rx="6" fill="#1C1F27"/>
-  <rect x="470" y="262" width="6" height="104" fill="#DA291C"/>
-  <text x="498" y="296" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#F4F4F5">“Dan Rilman menuntaskannya dengan deploy di menit-menit akhir</text>
-  <text x="498" y="324" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#F4F4F5">— seisi stadion berdiri!”</text>
-  <text x="498" y="352" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">— KOMENTATOR SIARAN</text>
+  <text x="470" y="120" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">NAMA</text>
+  <text x="470" y="150" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Sonny Rilman</text>
+  <text x="820" y="120" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">POSISI</text>
+  <text x="820" y="150" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Fullstack Developer</text>
+  <text x="470" y="192" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">NOMOR PUNGGUNG</text>
+  <text x="470" y="222" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">7</text>
+  <text x="820" y="192" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">ASAL</text>
+  <text x="820" y="222" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">Indonesia</text>
+  <text x="470" y="264" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">DEBUT</text>
+  <text x="470" y="294" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">2023</text>
+  <text x="820" y="264" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">KAKI TERKUAT</text>
+  <text x="820" y="294" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" fill="#F4F4F5">PHP</text>
+
+  <rect x="470" y="334" width="694" height="104" rx="6" fill="#1C1F27"/>
+  <rect x="470" y="334" width="6" height="104" fill="#DA291C"/>
+  <text x="498" y="368" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#F4F4F5">“Dan Rilman menuntaskannya dengan deploy di menit-menit akhir</text>
+  <text x="498" y="396" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="19" font-style="italic" fill="#F4F4F5">— seisi stadion berdiri!”</text>
+  <text x="498" y="424" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="11" letter-spacing="3" fill="#9CA3AF">— KOMENTATOR SIARAN</text>
 </svg>
