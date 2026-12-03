@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="128" viewBox="0 0 1200 128" role="img" aria-label="Rekrutan terakhir: sigap-assets. didatangkan 06.11.2026">
+  <defs><clipPath id="card"><rect x="1" y="1" width="1198" height="126" rx="10"/></clipPath></defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="128" fill="#14161C"/>
+    <rect width="252" height="128" fill="#1C1F27"/>
+    <polygon points="252,0 276,0 252,128" fill="#2B303A"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="126" rx="10" fill="none" stroke="#2B303A" stroke-width="1.5"/>
+
+  <circle cx="44" cy="58" r="7" fill="#DA291C"></circle>
+  <text x="60" y="64" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" font-style="italic" letter-spacing="2" fill="#F4F4F5">BURSA TRANSFER</text>
+  <text x="36" y="90" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="10" letter-spacing="3" fill="#9CA3AF" fill-opacity="0.8">TERKONFIRMASI</text>
+
+  <text x="306" y="62" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="30" font-weight="bold" font-style="italic" fill="#F4F4F5">Rekrutan terakhir: sigap-assets</text>
+  <text x="306" y="94" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="13" letter-spacing="2" fill="#FBE122">DIDATANGKAN 06.11.2026</text>
+  <text x="1164" y="94" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="2" fill="#DA291C">LIHAT REPO &#8594;</text>
+</svg>

@@ -31,6 +31,23 @@ const SHIRT = 7;
 
 /* ---------------------------------------------------------------- data --- */
 
+// Pesan commit terbaru dari beberapa repo yang terakhir dimainkan, untuk
+// komentar langsung di running text. Hanya baris pertama tiap pesan.
+async function fetchCommentary(repos) {
+  const lines = [];
+  for (const repo of repos) {
+    try {
+      const commits = await api(`/repos/${USER}/${repo.name}/commits?per_page=5`, USER);
+      for (const commit of commits) {
+        lines.push({ repo: repo.name, date: commit.commit.author.date, message: commit.commit.message.split("\n")[0] });
+      }
+    } catch (error) {
+      console.warn(`  ! komentar ${repo.name} dilewati: ${error.message}`);
+    }
+  }
+  return lines.sort((a, b) => b.date.localeCompare(a.date)).slice(0, 4);
+}
+
 // Kalender kontribusi diambil dari halaman publiknya, bukan GraphQL: GraphQL
 // butuh token bahkan untuk data publik, sedangkan build lokal berjalan tanpa
 // token. Jumlah per hari ada di tooltip yang menunjuk sel lewat atribut `for`.
@@ -112,6 +129,7 @@ async function collect() {
     createdAt: repo.created_at,
   });
   const oldest = [...played].sort((a, b) => a.created_at.localeCompare(b.created_at))[0];
+  const newest = [...played].sort((a, b) => b.created_at.localeCompare(a.created_at))[0];
 
   return {
     repoCount: owned.length,
@@ -123,6 +141,8 @@ async function collect() {
     lastPush: played[0]?.pushed_at,
     recent: played.slice(0, 5).map(slim),
     oldest: oldest ? slim(oldest) : null,
+    signing: newest ? slim(newest) : null,
+    commentary: await fetchCommentary(played.slice(0, 3)),
     calendar: await fetchCalendar(),
   };
 }
@@ -640,19 +660,32 @@ function jersey(x, y, scale, t) {
 }
 
 // Celana dan kaus kaki di bawah jersey: merah-putih-hitam lengkap adalah
-// kombinasi yang membuat kit kandangnya langsung dikenali.
+// kombinasi yang membuat kit kandangnya langsung dikenali. Ukurannya mengikuti
+// badan jersey yang sudah diperkecil, supaya satu set terlihat sepadan.
 function shortsAndSocks(cx, y, t) {
-  const sock = (x) => `<g transform="translate(${x} ${y + 74})">
-      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="${t.kitSocks}" stroke="${t.kitEdge}" stroke-width="1.5"/>
-      <rect x="0" y="6" width="30" height="4" fill="${t.red}"/>
-      <rect x="0" y="12" width="30" height="3" fill="${t.kitSocks === "#111111" ? "#FFFFFF" : "#111111"}" opacity="0.8"/>
+  const shorts =
+    "M-60 0H60L70 54Q71 60 65 60.5L9 58Q4 57.5 3 52L0 36-3 52Q-4 57.5-9 58L-65 60.5Q-71 60-70 54Z";
+  const stripes = t.kitSocks === "#111111" ? ["#DA291C", "#FFFFFF"] : ["#DA291C", "#111111"];
+
+  const sock = (sx) => `<g transform="translate(${sx} ${y + 72})">
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="${t.kitSocks}" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="url(#fabric)"/>
+      <rect x="-14" y="0" width="28" height="13" rx="2" fill="${t.kitSocks}" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect x="-14" y="3" width="28" height="3.5" fill="${stripes[0]}"/>
+      <rect x="-14" y="8" width="28" height="2.5" fill="${stripes[1]}"/>
     </g>`;
+
   return `<g>
-    <path d="M${cx - 78} ${y}H${cx + 78}L${cx + 86} ${y + 62}H${cx + 10}L${cx} ${y + 40}L${cx - 10} ${y + 62}H${cx - 86}Z" fill="${t.kitShorts}" stroke="${t.kitEdge}" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M${cx - 78} ${y}H${cx + 78}" stroke="${t.red}" stroke-width="5"/>
-    <path d="M${cx + 80} ${y + 14}L${cx + 85} ${y + 56}M${cx - 80} ${y + 14}L${cx - 85} ${y + 56}" stroke="${t.red}" stroke-width="4"/>
-    ${sock(cx - 70)}
-    <g transform="translate(${cx * 2} 0) scale(-1 1)">${sock(cx - 70)}</g>
+    <g transform="translate(${cx} ${y})">
+      <path d="${shorts}" fill="${t.kitShorts}" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="${shorts}" fill="url(#fabric)"/>
+      <rect x="-60" y="0" width="120" height="9" fill="#000000" fill-opacity="0.08"/>
+      <path d="M-60 1.2H60" stroke="${t.red}" stroke-width="2.5"/>
+      <path d="M-4 9-7 20M4 9 7 20" stroke="#8A9099" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M61 9 69.4 53M-61 9-69.4 53" stroke="${t.red}" stroke-width="3.5"/>
+    </g>
+    ${sock(cx - 34)}
+    ${sock(cx + 34)}
   </g>`;
 }
 
@@ -720,6 +753,44 @@ ${grid}
   <rect x="470" y="334" width="6" height="104" fill="${t.red}"/>
 ${quote}
   <text x="498" y="424" font-family="${MONO}" font-size="11" letter-spacing="3" fill="${t.inkSoft}">— KOMENTATOR SIARAN</text>
+</svg>
+`;
+}
+
+/* --------------------------------------------------------- berita transfer --- */
+
+// Repo yang paling baru dibuat diumumkan sebagai rekrutan. Dua minggu pertama
+// tampil sebagai breaking news; setelah itu turun jadi catatan rekrutan
+// terakhir, jadi README tidak perlu disunting saat beritanya basi.
+const FRESH_DAYS = 14;
+
+function renderTransfer({ signing }, t) {
+  const W = 1200;
+  const H = 128;
+  if (!signing) signing = { name: "—", language: null, createdAt: new Date().toISOString() };
+  const age = (Date.now() - new Date(signing.createdAt).getTime()) / 86_400_000;
+  const fresh = age <= FRESH_DAYS;
+
+  const kicker = fresh ? "BREAKING" : "BURSA TRANSFER";
+  const headline = fresh ? `RESMI! Sonny Rilman merekrut ${signing.name}` : `Rekrutan terakhir: ${signing.name}`;
+  const detail = [signing.language, `${fresh ? "diumumkan" : "didatangkan"} ${formatDate(signing.createdAt)}`].filter(Boolean).join(" · ");
+
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(`${headline}. ${detail}`)}">
+  <defs><clipPath id="card"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10"/></clipPath></defs>
+  <g clip-path="url(#card)">
+    <rect width="${W}" height="${H}" fill="${t.panel}"/>
+    <rect width="252" height="${H}" fill="${fresh ? t.red : t.panelAlt}"/>
+    <polygon points="252,0 276,0 252,${H}" fill="${fresh ? t.redDeep : t.line}"/>
+  </g>
+  <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="10" fill="none" stroke="${fresh ? t.red : t.line}" stroke-width="1.5"/>
+
+  <circle cx="44" cy="58" r="7" fill="${fresh ? "#FFFFFF" : t.red}">${fresh ? '<animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/>' : ""}</circle>
+  <text x="60" y="64" font-family="${SANS}" font-size="17" font-weight="bold" font-style="italic" letter-spacing="2" fill="${fresh ? "#FFFFFF" : t.ink}">${kicker}</text>
+  <text x="36" y="90" font-family="${MONO}" font-size="10" letter-spacing="3" fill="${fresh ? "#FFFFFF" : t.inkSoft}" fill-opacity="0.8">${fresh ? "BERITA TRANSFER" : "TERKONFIRMASI"}</text>
+
+  <text x="306" y="62" font-family="${SANS}" font-size="30" font-weight="bold" font-style="italic" fill="${t.ink}">${escapeXml(headline)}</text>
+  <text x="306" y="94" font-family="${MONO}" font-size="13" letter-spacing="2" fill="${t.gold}">${escapeXml(detail.toUpperCase())}</text>
+  <text x="${W - 36}" y="94" text-anchor="end" font-family="${MONO}" font-size="12" letter-spacing="2" fill="${t.red}">LIHAT REPO &#8594;</text>
 </svg>
 `;
 }
@@ -1165,20 +1236,23 @@ ${grid}
 // dimuat lewat <img>. Salinannya ditaruh pada jarak tetap P lalu seluruh
 // barisan digeser tepat sejauh P, jadi putarannya menyambung tanpa lompatan
 // berapa pun lebar teks aslinya.
-function renderTicker(t) {
+function renderTicker({ commentary = [] }, t) {
   const W = 1200;
   const H = 52;
   const tab = 176;
-  const text = TICKER.join("  ●  ");
+  const shorten = (text, max) => (text.length > max ? `${text.slice(0, max - 1)}…` : text);
+  const live = commentary.map((c) => `${formatDate(c.date).slice(0, 5)} — ${c.repo}: ${shorten(c.message, 56)}`);
+  const items = [TICKER[0], ...live, ...TICKER.slice(1)];
+  const text = items.join("  ●  ");
   const period = Math.ceil(textWidth(text, 15, 1.5, "sansBold") + 60);
   const copies = Math.ceil((W - tab) / period) + 2;
-  const runs = TICKER.map((item) => escapeXml(item)).join(`<tspan fill="${t.red}">  ●  </tspan>`);
+  const runs = items.map((item) => escapeXml(item)).join(`<tspan fill="${t.red}">  ●  </tspan>`);
 
   const lane = Array.from({ length: copies }, (_, i) =>
     `<text x="${tab + 24 + i * period}" y="32" font-family="${SANS}" font-size="15" font-weight="bold" letter-spacing="1.5" fill="${t.ink}" xml:space="preserve">${runs}</text>`,
   ).join("\n      ");
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(TICKER.join(" · "))}">
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeXml(items.join(" · "))}">
   <defs>
     <clipPath id="bar"><rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="8"/></clipPath>
     <clipPath id="lane"><rect x="${tab}" y="0" width="${W - tab}" height="${H}"/></clipPath>
@@ -1258,6 +1332,9 @@ async function stampReadme() {
   if (data.recent[0]) {
     after = after.replace(/<a href="[^"]*"><!-- motm -->/, `<a href="${data.recent[0].url}"><!-- motm -->`);
   }
+  if (data.signing) {
+    after = after.replace(/<a href="[^"]*"><!-- signing -->/, `<a href="${data.signing.url}"><!-- signing -->`);
+  }
 
   if (after !== before) {
     await writeFile(path, after, "utf8");
@@ -1269,7 +1346,8 @@ for (const [theme, t] of Object.entries(THEMES)) {
   await emit(`hero-${theme}`, renderHero(data, t));
   await emit(`stack-${theme}`, renderStack(icons, t));
   await emit(`stats-${theme}`, renderStats(data, t));
-  await emit(`ticker-${theme}`, renderTicker(t));
+  await emit(`ticker-${theme}`, renderTicker(data, t));
+  await emit(`transfer-${theme}`, renderTransfer(data, t));
   await emit(`profile-${theme}`, renderProfile(data, t));
   await emit(`scarf-${theme}`, renderScarf(t));
   await emit(`street-${theme}`, renderStreet(t));

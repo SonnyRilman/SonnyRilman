@@ -16,6 +16,12 @@
   <img alt="Penonton" src="https://komarev.com/ghpvc/?username=SonnyRilman&label=PENONTON&color=DA291C&style=for-the-badge" />
 </p>
 
+<a href="https://github.com/SonnyRilman/sigap-assets"><!-- signing --><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/transfer-dark.svg?v=0343d6a2" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/transfer-light.svg?v=3b5b128b" />
+  <img width="100%" alt="Berita transfer: repositori yang paling baru dibuat" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/transfer-dark.svg?v=0343d6a2" />
+</picture></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/street-dark.svg?v=bad19221" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/street-light.svg?v=34d0debb" />
@@ -29,9 +35,9 @@
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=8b42e023" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-light.svg?v=cb7ce929" />
-  <img width="100%" alt="Profil pemain: Sonny Rilman, nomor 7, fullstack developer asal Indonesia" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=8b42e023" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=01dee9b4" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-light.svg?v=f5d2c183" />
+  <img width="100%" alt="Profil pemain: Sonny Rilman, nomor 7, fullstack developer asal Indonesia" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/profile-dark.svg?v=01dee9b4" />
 </picture>
 
 Halo, saya Sonny — fullstack developer yang main di dua sisi lapangan: backend Laravel dan FastAPI, frontend React.
@@ -133,9 +139,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=661c471d" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=52ea96dc" />
-  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=661c471d" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=495838f0" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=dea0cd94" />
+  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=495838f0" />
 </picture>
 
 <picture>
@@ -167,9 +173,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
   <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=4f82706c" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=9c8c8f5f" />
-  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=4f82706c" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=7f44397b" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=734056f0" />
+  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=7f44397b" />
 </picture>
 
 </details>
@@ -181,7 +187,7 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </picture></a>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=0d548907" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-light.svg?v=c7fab8a7" />
-  <img width="100%" alt="Glory glory, code united — Sonny Rilman terbuka untuk kolaborasi, hubungi lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=0d548907" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=4a8b2d4f" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-light.svg?v=e912dcf8" />
+  <img width="100%" alt="Glory glory, code united — Sonny Rilman terbuka untuk kolaborasi, hubungi lewat LinkedIn" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/ticker-dark.svg?v=4a8b2d4f" />
 </picture>

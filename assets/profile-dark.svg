@@ -32,19 +32,28 @@
     <text x="150" y="252" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="150" font-weight="bold" fill="#FFFFFF" stroke="#111111" stroke-opacity="0.35" stroke-width="3" paint-order="stroke">7</text>
   </g>
   <g>
-    <path d="M131 290H287L295 352H219L209 330L199 352H123Z" fill="#FFFFFF" stroke="#7A140E" stroke-width="1.5" stroke-linejoin="round"/>
-    <path d="M131 290H287" stroke="#DA291C" stroke-width="5"/>
-    <path d="M289 304L294 346M129 304L124 346" stroke="#DA291C" stroke-width="4"/>
-    <g transform="translate(139 364)">
-      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="#111111" stroke="#7A140E" stroke-width="1.5"/>
-      <rect x="0" y="6" width="30" height="4" fill="#DA291C"/>
-      <rect x="0" y="12" width="30" height="3" fill="#FFFFFF" opacity="0.8"/>
+    <g transform="translate(209 290)">
+      <path d="M-60 0H60L70 54Q71 60 65 60.5L9 58Q4 57.5 3 52L0 36-3 52Q-4 57.5-9 58L-65 60.5Q-71 60-70 54Z" fill="#FFFFFF" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2" stroke-linejoin="round"/>
+      <path d="M-60 0H60L70 54Q71 60 65 60.5L9 58Q4 57.5 3 52L0 36-3 52Q-4 57.5-9 58L-65 60.5Q-71 60-70 54Z" fill="url(#fabric)"/>
+      <rect x="-60" y="0" width="120" height="9" fill="#000000" fill-opacity="0.08"/>
+      <path d="M-60 1.2H60" stroke="#DA291C" stroke-width="2.5"/>
+      <path d="M-4 9-7 20M4 9 7 20" stroke="#8A9099" stroke-width="1.6" stroke-linecap="round"/>
+      <path d="M61 9 69.4 53M-61 9-69.4 53" stroke="#DA291C" stroke-width="3.5"/>
     </g>
-    <g transform="translate(418 0) scale(-1 1)"><g transform="translate(139 364)">
-      <path d="M0 0H30V50C30 58 40 58 48 60V68H0Z" fill="#111111" stroke="#7A140E" stroke-width="1.5"/>
-      <rect x="0" y="6" width="30" height="4" fill="#DA291C"/>
-      <rect x="0" y="12" width="30" height="3" fill="#FFFFFF" opacity="0.8"/>
-    </g></g>
+    <g transform="translate(175 362)">
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="#111111" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="url(#fabric)"/>
+      <rect x="-14" y="0" width="28" height="13" rx="2" fill="#111111" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect x="-14" y="3" width="28" height="3.5" fill="#DA291C"/>
+      <rect x="-14" y="8" width="28" height="2.5" fill="#FFFFFF"/>
+    </g>
+    <g transform="translate(243 362)">
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="#111111" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <path d="M-12 0H12V52Q12 64 0 64-12 64-12 52Z" fill="url(#fabric)"/>
+      <rect x="-14" y="0" width="28" height="13" rx="2" fill="#111111" stroke="#000000" stroke-opacity="0.35" stroke-width="1.2"/>
+      <rect x="-14" y="3" width="28" height="3.5" fill="#DA291C"/>
+      <rect x="-14" y="8" width="28" height="2.5" fill="#FFFFFF"/>
+    </g>
   </g>
 
   <g transform="translate(1080 60) rotate(-8)">
