@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Jadwal dan hasil: sigap-assets, .nettraning, project_gaabut, sisrek, sisrek_haircare. Form lima minggu: L D L L D">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Jadwal dan hasil: sigap-assets, .nettraning, project_gaabut, sisrek, sisrek_haircare. Form lima minggu: D L L L D">
   <rect x="1" y="1" width="1198" height="358" rx="10" fill="#14161C" stroke="#2B303A" stroke-width="1.5"/>
 
   <text x="36" y="52" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" font-style="italic" letter-spacing="1" fill="#F4F4F5">JADWAL &amp; HASIL</text>
   <text x="974" y="51" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Consolas, monospace" font-size="12" letter-spacing="3" fill="#9CA3AF">FORM</text>
-  <circle cx="1005" cy="46" r="14" fill="#DA291C"/>
-  <text x="1005" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
-  <circle cx="1041" cy="46" r="14" fill="#8A919C"/>
-  <text x="1041" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">D</text>
+  <circle cx="1005" cy="46" r="14" fill="#8A919C"/>
+  <text x="1005" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">D</text>
+  <circle cx="1041" cy="46" r="14" fill="#DA291C"/>
+  <text x="1041" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
   <circle cx="1077" cy="46" r="14" fill="#DA291C"/>
   <text x="1077" y="51" text-anchor="middle" font-family="'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="13" font-weight="bold" fill="#FFFFFF">L</text>
   <circle cx="1113" cy="46" r="14" fill="#DA291C"/>
