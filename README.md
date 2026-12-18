@@ -139,9 +139,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=f43d604a" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=59b5fe3e" />
-  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=f43d604a" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=af211e3b" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=4f16605b" />
+  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=af211e3b" />
 </picture>
 
 <picture>
@@ -173,9 +173,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
   <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=dbfefdbb" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=5d87f006" />
-  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=dbfefdbb" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=a21dfd99" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=2bf11902" />
+  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=a21dfd99" />
 </picture>
 
 </details>
