@@ -139,15 +139,15 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=d31d26e6" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=4b11004e" />
-  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=d31d26e6" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=ab731d36" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-light.svg?v=ac6b7049" />
+  <img width="100%" alt="Peta panas kontribusi setahun terakhir di atas lapangan" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/heatmap-dark.svg?v=ab731d36" />
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=ca91fbdb" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-light.svg?v=0087c07c" />
-  <img width="100%" alt="Jadwal dan hasil: repositori yang terakhir dimainkan, dan form lima minggu terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=ca91fbdb" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=61a65a99" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-light.svg?v=a92df2b5" />
+  <img width="100%" alt="Jadwal dan hasil: repositori yang terakhir dimainkan, dan form lima minggu terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/fixtures-dark.svg?v=61a65a99" />
 </picture>
 
 <picture>
@@ -173,9 +173,9 @@ Kalau mau ngobrol, saya ada di [LinkedIn](https://www.linkedin.com/in/sonnyrilma
   <br />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=129515c5" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=a6f09b9a" />
-  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=129515c5" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=efeaf1eb" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-light.svg?v=c5e1021c" />
+  <img width="100%" alt="Tinjauan VAR: fakta ngoding dari data GitHub setahun terakhir" src="https://raw.githubusercontent.com/SonnyRilman/SonnyRilman/main/assets/var-dark.svg?v=efeaf1eb" />
 </picture>
 
 </details>
